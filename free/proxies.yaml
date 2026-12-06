@@ -378,31 +378,6 @@ proxies:
   sni: www.microsoft.com
   type: hysteria2
   udp: true
-- name: "\U0001F1F9\U0001F1FC237762 | \u26A1\uFE0FTelegram = t.me/S..."
-  obfs: salamander
-  obfs-password: 88cf97ba4f9d4f05f51eda4b551424c7
-  password: 528960151dfb61782dc3b2181dbf572340df6fd233c2a143
-  port: 32443
-  server: 69.8.139.88
-  sni: tw.cyh777.top
-  tls: false
-  type: hysteria2
-- name: '@OutlineReleasedKey #1'
-  password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
-  port: 443
-  server: 94.183.170.54
-  skip-cert-verify: true
-  sni: w2y31bt.codyone.ru
-  tls: false
-  type: hysteria2
-- name: "\U0001F1E9\U0001F1EA 1@exclavevpn"
-  password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
-  port: 443
-  server: node.codyplus.app
-  skip-cert-verify: true
-  sni: node.unlocknet.store
-  tls: false
-  type: hysteria2
 - name: "\U0001F1FA\U0001F1F8139909 | \u26A1\uFE0FTelegram = t.me/S..."
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
@@ -417,6 +392,20 @@ proxies:
   server: 171.22.183.158
   skip-cert-verify: false
   sni: 171.22.183.158
+  tls: false
+  type: hysteria2
+- name: '@OutlineReleasedKey'
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  port: 42848
+  server: 91.211.27.231
+  skip-cert-verify: false
+  tls: false
+  type: hysteria2
+- name: '@VPsave'
+  password: 0b396097d052915ef304b40d2bda6a2d
+  port: 8443
+  server: 179.254.94.184
+  skip-cert-verify: true
   tls: false
   type: hysteria2
 - name: "\u27051@oneclickvpnkeys"
@@ -457,22 +446,21 @@ proxies:
   sni: 216.73.157.142
   tls: false
   type: hysteria2
-- name: "\U0001F1F8\U0001F1EC214601 | \u26A1\uFE0FTelegram = t.me/v..."
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 18.143.176.12
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
-- name: '@OutlineReleasedKey'
+- name: '@OutlineReleasedKey #1'
   password: 7ltdv0p-ThUzWHLNKwejOnmWRVfgq7gswzL34GP_7n8
   port: 443
   server: 48.102.229.114
   sni: der.substituteme.space
   tls: false
   type: hysteria2
-- name: '@VPsave'
+- name: '@OutlineReleasedKey #2'
+  password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
+  port: 443
+  server: 94.183.170.54
+  sni: w2y31bt.codyone.ru
+  tls: false
+  type: hysteria2
+- name: '@VPsave #1'
   password: 8bb68d04-6973-11ee-b518-f23c9164ca5d
   port: 443
   server: fc05feb7-tmm5c0-tpv2b9-1o8ak.hk3.hyhuawei.com
@@ -480,27 +468,25 @@ proxies:
   sni: fc05feb7-tmm5c0-tpv2b9-1o8ak.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #2'
-  password: 8ea3b839-a364-4402-992d-aa6b5d3d2166
-  port: 4444
-  server: 48.102.214.173
-  sni: fl1.edgeport.cloud
+- down: ''
+  fingerprint: ''
+  name: "\U0001F1EB\U0001F1EEFI_2|2.3MB/s"
+  obfs: ''
+  obfs-password: ''
+  password: 8bc569d4-ecad-4e0a-adda-4aabf731e1b0
+  port: 443
+  server: 138.124.241.81
+  skip-cert-verify: false
+  sni: media.embrofree.org
   tls: false
   type: hysteria2
+  up: ''
 - name: '@vasl_bashim #1'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.113
   skip-cert-verify: false
   sni: mother-earth.fyi
-  tls: false
-  type: hysteria2
-- name: "\U0001F6DC33@oneclickvpnkeys"
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.146
-  skip-cert-verify: true
-  sni: 'off'
   tls: false
   type: hysteria2
 - alpn:
@@ -516,7 +502,6 @@ proxies:
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.38
-  skip-cert-verify: false
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
@@ -530,26 +515,19 @@ proxies:
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: '@VPsave #1'
+- name: '@VPsave #2'
   password: 96c05d38-f509-4968-8970-4a11918983ec
   port: 443
-  server: 2.27.23.242
-  sni: se-reserv.alderfield.apruxdomain.xyz
+  server: pl.alderfield.apruxdomain.xyz
+  sni: pl.alderfield.apruxdomain.xyz
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #6'
-  password: Cqx5aT9Zux
-  port: 54706
-  server: 185.200.199.179
-  skip-cert-verify: true
-  tls: false
-  type: hysteria2
-- name: "\U0001F1E8\U0001F1E6237848 | \u26A1\uFE0FTelegram = t.me/S..."
-  password: Hy2
+- name: "\U0001F1ED\U0001F1F0238268 | \u26A1\uFE0FTelegram = t.me/S..."
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
-  server: 66.154.102.29
+  server: 202.146.222.54
   skip-cert-verify: true
-  sni: www.microsoft.com
+  sni: vpn-hk-004.fastervpn.world
   tls: false
   type: hysteria2
 - name: "\U0001FA75+@Azarakhsh_Proxy+\U0001FA77"
@@ -562,7 +540,7 @@ proxies:
   sni: 179.61.132.96
   tls: false
   type: hysteria2
-- name: "\U0001F1E9\U0001F1EA237894 | \u26A1\uFE0FTelegram = t.me/S..."
+- name: "\u27059@oneclickvpnkeys"
   password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
   port: 443
   server: 48.102.130.17
@@ -659,39 +637,47 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: "\u1D1B\u1D07\u029F\u1D07\u0262\u0280\u1D00\u1D0D \u026A\u1D05 = @\uA730xx\u0274\
-    \u1D07\u1D1B\U0001F37C"
-  obfs: salamander
-  obfs-password: iGG6aZn4KYBdne8ikT9tH66F
-  password: ZfjH7SiCS0fPdwXi9CVJCAbYujNbD1jw
-  port: 55599
-  server: ir1.daropanjareh1986.ir
-  sni: ir1.daropanjareh1986.ir
+- name: "\U0001F1F9\U0001F1FC238272 | \u26A1\uFE0FTelegram = t.me/S..."
+  password: YlijfGmWucFyK7CWFSvhzNw9
+  port: 443
+  server: 103.246.219.152
+  sni: sky1.tw.fastline0927.com
   tls: false
   type: hysteria2
-- name: '@VPsave #2'
+- name: '@VPsave #3'
   password: a4c9b7cc-a816-11ed-9f65-f23c9164ca5d
   port: 443
   server: 120f2c88-tpneo0-tsr0v9-4lg6.hk3.hyhuawei.com
   sni: 120f2c88-tpneo0-tsr0v9-4lg6.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '@VPsave #3'
+- name: '@VPsave #4'
   password: aed1cc24-351d-11ef-ba52-f23c9164ca5d
   port: 443
   server: 00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com
   sni: 00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '@VPsave #4'
+- name: '@VPsave #5'
   password: aed1cc24-351d-11ef-ba52-f23c9164ca5d
   port: 443
   server: b503b615-tm96o0-tne5x4-1rfon.hk3.hyhuawei.com
   skip-cert-verify: true
   sni: b503b615-tm96o0-tne5x4-1rfon.hk3.hyhuawei.com
+  tls: false
+  type: hysteria2
+- alpn:
+  - h2
+  - http/1.1
+  - h3
+  name: '@V2rayNPVTConfig #2'
+  obfs: salamander
+  obfs-password: 3o2w8n0teyh0syjs
+  password: ai8f50xzr51p6qwn
+  port: 31229
+  server: itxa1poj.zibayeman.com
+  skip-cert-verify: false
+  sni: itxa1poj.zibayeman.com
   tls: false
   type: hysteria2
 - name: '@KAFING_2'
@@ -714,14 +700,14 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: "\U0001F6DC39@oneclickvpnkeys"
-  password: b84969fc-0d7d-428e-ac67-68feccfa2559
-  port: 8443
-  server: 92.242.165.141
-  sni: speedtestmark.com
+- name: "\U0001F1E9\U0001F1EA238125 | \u26A1\uFE0FTelegram = t.me/S..."
+  password: b8e72dea-29f0-41a5-94b0-b2be79085a67
+  port: 443
+  server: 135.126.21.63
+  sni: berlin.stopurban.ru
   tls: false
   type: hysteria2
-- name: "\U0001F1EC\U0001F1E7237891 | \u26A1\uFE0FTelegram = t.me/S..."
+- name: "\u27054@oneclickvpnkeys"
   obfs: salamander
   obfs-password: rmPifBmgj3g17UcS
   password: capadm402393c2
@@ -731,7 +717,7 @@ proxies:
   sni: vpn.local
   tls: false
   type: hysteria2
-- name: "\U0001F1E9\U0001F1EA237896 | \u26A1\uFE0FTelegram = t.me/S..."
+- name: "\u270511@oneclickvpnkeys"
   obfs: salamander
   obfs-password: lBMApke34h6s7Lsb
   password: capadm541bb988
@@ -741,7 +727,7 @@ proxies:
   sni: vpn.local
   tls: false
   type: hysteria2
-- name: "\U0001F1EA\U0001F1F8237929 | \u26A1\uFE0FTelegram = t.me/S..."
+- name: "\u270545@oneclickvpnkeys"
   obfs: salamander
   obfs-password: BRSoROSPGCIHlaUB
   password: capadm912be8e6
@@ -751,7 +737,7 @@ proxies:
   sni: vpn.local
   tls: false
   type: hysteria2
-- name: "\U0001F1EB\U0001F1F7237893 | \u26A1\uFE0FTelegram = t.me/S..."
+- name: "\u27058@oneclickvpnkeys"
   obfs: salamander
   obfs-password: 4ZK10qYjPHLxpNwQ
   password: capadma26f24cf
@@ -761,7 +747,7 @@ proxies:
   sni: vpn.local
   tls: false
   type: hysteria2
-- name: "\U0001F1E9\U0001F1EA237922 | \u26A1\uFE0FTelegram = t.me/S..."
+- name: "\u270534@oneclickvpnkeys"
   password: cdbba358-d0aa-4177-b21c-a5fa7f3eefa5
   port: 65534
   server: dea1.xn--9kq85xcu6b.com
@@ -769,14 +755,22 @@ proxies:
   sni: mirror.dogado.de
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #7'
+- name: '@OutlineReleasedKey #6'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '@V2rayNPVTConfig'
+- name: "\u270562@oneclickvpnkeys"
+  password: dongtaiwang.com
+  port: 443
+  server: 2001:bc8:32d7:17b::6
+  skip-cert-verify: true
+  sni: www.microsoft.com
+  tls: false
+  type: hysteria2
+- name: "@ConfigV2RayNG \U0001F1ED\U0001F1F0"
   obfs: salamander
   obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
   password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
@@ -786,7 +780,7 @@ proxies:
   sni: nas.aizhzo.com
   tls: false
   type: hysteria2
-- name: '@VPsave #5'
+- name: '@VPsave #6'
   password: ePPsH1bMFD
   port: 50541
   server: 23.141.172.229
@@ -794,37 +788,23 @@ proxies:
   sni: is1-ssl.mzstatic.com
   tls: false
   type: hysteria2
+- name: "\U0001F1EE\U0001F1F1238133 | \u26A1\uFE0FTelegram = t.me/S..."
+  password: f25f19f29ce3fb53a35bf1b35b452a43
+  port: 50160
+  server: 129.159.156.109
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
-  name: '@OutlineReleasedKey #8'
+  name: '@OutlineReleasedKey #7'
   password: fb721937-6284-4892-9cbd-c3ba2cb66b4a
   port: 443
   server: 5.35.89.180
   sni: 5-35-89-180.sslip.io
   tls: false
   type: hysteria2
-- name: '@vasl_bashim #3'
-  password: fbc6b9d3-92fe-4937-9e73-5a9a75263a9c
-  port: 443
-  server: 152.234.218.196
-  skip-cert-verify: false
-  sni: media.embrofree.org
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: "\U0001F1F8\U0001F1EA237820 | \u26A1\uFE0FTelegram = t.me/S..."
-  obfs: salamander
-  obfs-password: yrv38qwan34ik795
-  password: mcfnc10qzs0jt5g5
-  port: 24415
-  server: mahan.drag0n.ir
-  sni: mahan.drag0n.ir
-  tls: false
-  type: hysteria2
-- name: "\U0001F1F8\U0001F1EA237853 | \u26A1\uFE0FTelegram = t.me/S..."
+- name: 'Channel : @Daily_Configs'
   obfs: salamander
   obfs-password: yrv38qwan34ik795
   password: mcfnc10qzs0jt5g5
@@ -834,21 +814,7 @@ proxies:
   sni: mahan.drag0n.ir
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: "\U0001F1F8\U0001F1EA237819 | \u26A1\uFE0FTelegram = t.me/S..."
-  obfs: salamander
-  obfs-password: yrv38qwan34ik795
-  password: mcfnc10qzs0jt5g5
-  port: 49600
-  server: mahan.drag0n.ir
-  sni: mahan.drag0n.ir
-  tls: false
-  type: hysteria2
-- name: "\U0001F1F8\U0001F1EA237852 | \u26A1\uFE0FTelegram = t.me/S..."
+- name: 'Channel : @Daily_Configs #1'
   obfs: salamander
   obfs-password: yrv38qwan34ik795
   password: mcfnc10qzs0jt5g5
@@ -880,23 +846,28 @@ proxies:
   sni: 49.12.106.247
   tls: false
   type: hysteria2
-- name: '@VPsave #6'
+- name: '@MigMigVPNSHOP #1'
+  obfs: salamander
+  obfs-password: bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI
+  password: psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY
+  port: 8443
+  server: 49.12.106.247
+  skip-cert-verify: false
+  sni: 49.12.106.247
+  tls: false
+  type: hysteria2
+- name: '@VPsave #7'
   password: self
   port: 443
   server: vps.wannian.fun
   sni: vps.wannian.fun
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: "\U0001F1EE\U0001F1F7237944 | \u26A1\uFE0FTelegram = t.me/S..."
-  obfs: salamander
-  obfs-password: iGG6aZn4KYBdne8ikT9tH66F
-  password: u9y4ccsnAcNngzT4KdTmBoNvguDpobA8
-  port: 55599
-  server: ir1.daropanjareh1986.ir
-  sni: ir1.daropanjareh1986.ir
+- name: "\U0001F1EF\U0001F1F5238246 | \u26A1\uFE0FTelegram = t.me/S..."
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  port: 8443
+  server: 8.211.175.236
+  skip-cert-verify: true
   tls: false
   type: hysteria2
 - name: 'Telegram@vpnjey #9'
@@ -1031,17 +1002,6 @@ proxies:
     headers:
       Host: 95.128.71.79
     path: /vless
-- name: "\U0001F1F8\U0001F1EC[www.v2nodes.com] vless-SG-3..."
-  network: ws
-  port: 2052
-  server: 104.18.109.147
-  tls: false
-  type: vless
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  ws-opts:
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-    path: /Telegram-XV2ry2?ed=2048
 - client-fingerprint: chrome
   name: "\U0001F1F8\U0001F1EC[www.v2nodes.com] vless-SG-7..."
   network: ws
@@ -1055,19 +1015,7 @@ proxies:
     headers:
       Host: kozel.cc.cd
     path: /118.151.222.66=17317fp=chrome
-- name: "\U0001F1F8\U0001F1EC[www.v2nodes.com] vless-SG-1... #4"
-  network: ws
-  port: 8080
-  server: www.gov.se
-  servername: www.gov.se
-  tls: false
-  type: vless
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-  ws-opts:
-    headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-    path: /
-- name: "\U0001F1F8\U0001F1EC[www.v2nodes.com] vless-SG #3"
+- name: "\U0001F1F8\U0001F1EC[www.v2nodes.com] vless-SG #2"
   network: ws
   port: 443
   server: kozel.cc.cd
@@ -1079,7 +1027,18 @@ proxies:
     headers:
       Host: kozel.cc.cd
     path: /118.151.222.66=17317fp=chromefp=chrome
-- name: "\U0001F1F8\U0001F1EC[www.v2nodes.com] vless-SG-2... #1"
+- name: "\U0001F1F8\U0001F1EC[www.v2nodes.com] vless-SG-3..."
+  network: ws
+  port: 2052
+  server: 104.18.109.147
+  tls: false
+  type: vless
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  ws-opts:
+    headers:
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+    path: /Telegram-XV2ry2?ed=2048
+- name: "\U0001F1F8\U0001F1EC[www.v2nodes.com] vless-SG-2..."
   network: ws
   port: 8080
   server: 104.26.13.31
@@ -1091,7 +1050,7 @@ proxies:
     headers:
       Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
     path: /
-- name: "\U0001F3F3[www.v2nodes.com] vless- #1"
+- name: "\U0001F3F3[www.v2nodes.com] vless- #2"
   network: ws
   port: 80
   server: gery.dimoby.ir
@@ -1105,7 +1064,7 @@ proxies:
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: "\U0001F1E9\U0001F1EA[www.v2nodes.com] vless-DE-1..."
+  name: "\U0001F3F3[www.v2nodes.com] vless- #3"
   network: grpc
   port: 443
   server: 179.254.166.7
@@ -1114,7 +1073,7 @@ proxies:
   type: vless
   uuid: a5ab68e6-705d-4df6-af68-a6968d11f0bb
 - client-fingerprint: chrome
-  name: "\U0001F1E9\U0001F1EA[www.v2nodes.com] vless-DE-1... #3"
+  name: "\U0001F1E9\U0001F1EA[www.v2nodes.com] vless-DE-1... #2"
   network: ws
   port: 443
   server: xray-c02-3pkt1e.cranl.net
@@ -1127,7 +1086,7 @@ proxies:
       Host: xray-c02-3pkt1e.cranl.net
     path: /vless
 - client-fingerprint: chrome
-  name: "\U0001F1E9\U0001F1EA[www.v2nodes.com] vless-DE-1... #4"
+  name: "\U0001F1E9\U0001F1EA[www.v2nodes.com] vless-DE-1... #3"
   network: ws
   port: 3535
   server: detun.primesell.ir
@@ -1142,7 +1101,7 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: "\U0001F1E9\U0001F1EA[www.v2nodes.com] vless-DE-1... #5"
+  name: "\U0001F1E9\U0001F1EA[www.v2nodes.com] vless-DE-1... #4"
   network: grpc
   port: 443
   server: 179.254.166.6
@@ -1153,7 +1112,7 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: "\U0001F1E9\U0001F1EA[www.v2nodes.com] vless-DE-1... #7"
+  name: "\U0001F1E9\U0001F1EA[www.v2nodes.com] vless-DE-1... #6"
   network: grpc
   port: 443
   server: 179.254.166.8
@@ -1161,7 +1120,7 @@ proxies:
   tls: true
   type: vless
   uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
-- name: "\U0001F1E9\U0001F1EA[www.v2nodes.com] vless-DE-1... #9"
+- name: "\U0001F1E9\U0001F1EA[www.v2nodes.com] vless-DE-1... #8"
   port: 49313
   server: 159.195.207.238
   tls: false
@@ -1178,6 +1137,18 @@ proxies:
     headers:
       Host: ov-germany1.09vpn.com
     path: /vless/
+- name: "\U0001F1F8\U0001F1EC[www.v2nodes.com] vless-SG-1... #4"
+  network: ws
+  port: 8080
+  server: www.gov.se
+  servername: www.gov.se
+  tls: false
+  type: vless
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  ws-opts:
+    headers:
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+    path: /
 - name: "\U0001F1EB\U0001F1EE[www.v2nodes.com] vless-FI-1..."
   network: ws
   port: 14430
@@ -1227,13 +1198,7 @@ proxies:
     headers:
       Host: ov-france1.09vpn.com
     path: /vless/
-- name: "\U0001F3F3[www.v2nodes.com] vless- #2"
-  port: 23576
-  server: 62.210.91.2
-  tls: false
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-- name: "\U0001F1EC\U0001F1E7[www.v2nodes.com] vless-GB-1..."
+- name: "\U0001F1EC\U0001F1E7[www.v2nodes.com] vless-GB-1... #1"
   port: 8443
   server: node-uk.connectsuite.org
   servername: node-uk.connectsuite.org
@@ -1253,7 +1218,7 @@ proxies:
     headers:
       Host: wallweb1.shipzo.tech
     path: /vless
-- name: "\U0001F3F3[www.v2nodes.com] vless- #3"
+- name: "\U0001F3F3[www.v2nodes.com] vless- #4"
   network: ws
   port: 14430
   server: 13.140.56.100
@@ -1278,10 +1243,11 @@ proxies:
       Host: jp-osa.862400.xyz
     path: /announcement
 - client-fingerprint: unsafe
+  encryption: none
   name: "\U0001F1EF\U0001F1F5[www.v2nodes.com] vless-JP-1... #1"
   network: ws
   port: 443
-  server: 193.111.30.37
+  server: 172.64.152.19
   servername: jp3.yohototo.top
   tls: true
   type: vless
@@ -1299,7 +1265,7 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
-- name: "\U0001F3F3[www.v2nodes.com] vless- #4"
+- name: "\U0001F3F3[www.v2nodes.com] vless- #5"
   network: ws
   port: 8080
   server: 8.6.112.86
@@ -1324,7 +1290,7 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: rpc.v2.ObjectService
-  name: "\U0001F1F3\U0001F1F1[www.v2nodes.com] vless-NL-1... #5"
+  name: "\U0001F1F3\U0001F1F1[www.v2nodes.com] vless-NL-1... #4"
   network: grpc
   port: 443
   server: 188.225.38.82
@@ -1338,7 +1304,7 @@ proxies:
   client-fingerprint: ios
   grpc-opts:
     grpc-service-name: rpc.v2.ObjectService
-  name: "\U0001F1F3\U0001F1F1[www.v2nodes.com] vless-NL-1... #6"
+  name: "\U0001F1F3\U0001F1F1[www.v2nodes.com] vless-NL-1... #5"
   network: grpc
   port: 443
   server: 188.225.44.208
@@ -1346,20 +1312,8 @@ proxies:
   tls: true
   type: vless
   uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
-- name: "\U0001F3F3[www.v2nodes.com] vless- #7"
-  network: ws
-  port: 443
-  server: 91.215.43.114
-  servername: session.stream-stars.org
-  tls: true
-  type: vless
-  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
-  ws-opts:
-    headers:
-      Host: session.stream-stars.org
-    path: /gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bd
 - client-fingerprint: chrome
-  name: "\U0001F1F3\U0001F1F1[www.v2nodes.com] vless-NL-1... #7"
+  name: "\U0001F1F3\U0001F1F1[www.v2nodes.com] vless-NL-1... #6"
   port: 443
   server: free-server.techsonic.dev
   servername: aka.ms
@@ -1412,6 +1366,19 @@ proxies:
     headers:
       Host: cdn.plumstatic.com
     path: /ws
+- name: "\U0001F1F8\U0001F1EC[www.v2nodes.com] vless-SG-9..."
+  network: ws
+  port: 443
+  server: 162.159.152.4
+  servername: rAyAn-007.mAxImA.DpDnS.OrG
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
+  ws-opts:
+    headers:
+      Host: rAyAn-007.mAxImA.DpDnS.OrG
+    path: /fp=chrome
 - client-fingerprint: chrome
   encryption: none
   name: "\U0001F1F8\U0001F1EC[www.v2nodes.com] vless-SG-7... #1"
@@ -1427,18 +1394,6 @@ proxies:
     headers:
       Host: rAyAn-007.mAxImA.DpDnS.OrG
     path: /
-- name: "\U0001F1F8\U0001F1EC[www.v2nodes.com] vless-SG-2..."
-  network: ws
-  port: 2083
-  server: 172.67.74.177
-  servername: edge.yzkvm.top
-  tls: true
-  type: vless
-  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
-  ws-opts:
-    headers:
-      Host: edge.yzkvm.top
-    path: /fp=chrome
 - name: "\U0001F3F3[www.v2nodes.com] vless- #8"
   network: ws
   port: 2083
@@ -1452,7 +1407,7 @@ proxies:
       Host: v4-77j.pages.dev
     path: /fp=chrome
 - client-fingerprint: random
-  name: "\U0001F1FA\U0001F1F8[www.v2nodes.com] vless-US-1..."
+  name: "\U0001F1FA\U0001F1F8[www.v2nodes.com] vless-US-1... #1"
   network: ws
   port: 443
   server: 144.34.171.49
@@ -1465,13 +1420,14 @@ proxies:
       Host: vpn.pokertool.site
     path: /ws-70a22f9c78d4cfa9
 - client-fingerprint: chrome
-  name: "\U0001F1FA\U0001F1F8[www.v2nodes.com] vless-US-1... #1"
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #10"
   network: tcp
   port: 443
   server: 199.102.217.41
   servername: www.microsoft.com
   tls: true
   type: vless
+  udp: true
   uuid: eafa9bd1-1cad-4815-9cdf-6a44b30f18d6
   ws-opts:
     path: /
@@ -1507,7 +1463,7 @@ proxies:
   server: 152.53.1.57
   type: ss
 - cipher: aes-256-gcm
-  name: "\U0001F3F3[www.v2nodes.com] ss-"
+  name: "\U0001F1E6\U0001F1F9[www.v2nodes.com] ss-AT-1595..."
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.110.60.9
@@ -1525,12 +1481,6 @@ proxies:
   server: 51.79.85.185
   type: ss
 - cipher: aes-256-gcm
-  name: "\U0001F1E8\U0001F1E6[www.v2nodes.com] ss-CA-1558..."
-  password: Y6R9pAtvxxzmGC
-  port: 5000
-  server: 51.222.200.165
-  type: ss
-- cipher: aes-256-gcm
   name: "\U0001F1E8\U0001F1E6[www.v2nodes.com] ss-CA-1557..."
   password: kDWvXYZoTBcGkC4
   port: 8882
@@ -1543,16 +1493,10 @@ proxies:
   server: 51.222.155.113
   type: ss
 - cipher: aes-256-gcm
-  name: "\U0001F3F3[www.v2nodes.com] ss- #1"
+  name: "\U0001F1E8\U0001F1E6[www.v2nodes.com] ss-CA-1546... #1"
   password: g5MeD6Ft3CWlJId
   port: 5003
   server: 51.222.155.32
-  type: ss
-- cipher: aes-256-gcm
-  name: "\U0001F1E8\U0001F1E6[www.v2nodes.com] ss-CA-1545..."
-  password: kDWvXYZoTBcGkC4
-  port: 8882
-  server: 51.79.49.116
   type: ss
 - cipher: aes-256-gcm
   name: "\U0001F1E8\U0001F1E6[www.v2nodes.com] ss-CA-1538..."
@@ -1591,13 +1535,19 @@ proxies:
   server: 47.254.128.109
   type: ss
 - cipher: 2022-blake3-chacha20-poly1305
-  name: "\U0001F1E9\U0001F1EA[www.v2nodes.com] ss-DE-1622..."
+  name: "\U0001F1E9\U0001F1EA[www.v2nodes.com] ss-DE-1624... #2"
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
   server: 47.254.170.95
   type: ss
 - cipher: 2022-blake3-chacha20-poly1305
-  name: "\U0001F1E9\U0001F1EA[www.v2nodes.com] ss-DE-1608..."
+  name: "\U0001F1E9\U0001F1EA[www.v2nodes.com] ss-DE-1622..."
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.254.143.169
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: "\U0001F3F3[www.v2nodes.com] ss-"
   password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
   port: 443
   server: 89.127.4.161
@@ -1613,12 +1563,6 @@ proxies:
   password: RexnBgU7EV5ADxG
   port: 7001
   server: 213.202.208.199
-  type: ss
-- cipher: aes-256-gcm
-  name: "\U0001F1EA\U0001F1EC[www.v2nodes.com] ss-EG-1599..."
-  password: pKEW8JPByTVTLtM
-  port: 443
-  server: 38.54.59.102
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: "\U0001F1EA\U0001F1F8[www.v2nodes.com] ss-ES-1443..."
@@ -1651,31 +1595,31 @@ proxies:
   server: 167.17.64.27
   type: ss
 - cipher: aes-256-gcm
-  name: "\U0001F1EB\U0001F1F7[www.v2nodes.com] ss-FR-1615... #2"
+  name: "\U0001F3F3[www.v2nodes.com] ss- #1"
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 172.99.189.142
   type: ss
 - cipher: aes-256-gcm
-  name: "\U0001F1EB\U0001F1F7[www.v2nodes.com] ss-FR-1615... #3"
+  name: "\U0001F1EB\U0001F1F7[www.v2nodes.com] ss-FR-1615... #2"
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.175
   type: ss
 - cipher: aes-256-gcm
-  name: "\U0001F1EB\U0001F1F7[www.v2nodes.com] ss-FR-1615... #4"
+  name: "\U0001F1EB\U0001F1F7[www.v2nodes.com] ss-FR-1615... #3"
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.22
   type: ss
 - cipher: aes-256-gcm
-  name: "\U0001F3F3[www.v2nodes.com] ss- #2"
+  name: "\U0001F1EC\U0001F1E7[www.v2nodes.com] ss-GB-1616..."
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 198.244.201.129
   type: ss
 - cipher: aes-256-gcm
-  name: "\U0001F1EC\U0001F1E7[www.v2nodes.com] ss-GB-1616..."
+  name: "\U0001F1EC\U0001F1E7[www.v2nodes.com] ss-GB-1616... #1"
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 198.244.202.215
@@ -1717,60 +1661,60 @@ proxies:
   server: 141.98.101.178
   type: ss
 - cipher: aes-256-gcm
-  name: "\U0001F1EE\U0001F1F9IT_5|2.9MB/s"
+  name: "\U0001F1EE\U0001F1F9[www.v2nodes.com] ss-IT-1619..."
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.72
   type: ss
-  udp: true
 - cipher: aes-256-gcm
-  name: "\U0001F1EE\U0001F1F9[www.v2nodes.com] ss-IT-1619... #1"
+  name: "\U0001F1EE\U0001F1F9 \u610F\u5927\u5229 | ITA #3"
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.36
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: "\U0001F1EE\U0001F1F9[www.v2nodes.com] ss-IT-1619... #2"
+  name: "\U0001F1EE\U0001F1F9 \u610F\u5927\u5229 | ITA #2"
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.81
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: "\U0001F1EE\U0001F1F9 \u610F\u5927\u5229 | ITA #3"
+  name: "\U0001F1EE\U0001F1F9IT_2|1.5MB/s"
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.63
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: "\U0001F1EE\U0001F1F9IT_6|3.3MB/s"
+  name: "\U0001F1EE\U0001F1F9[www.v2nodes.com] ss-IT-1619... #4"
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.99
   type: ss
-  udp: true
 - cipher: aes-256-gcm
-  name: "\U0001F1EE\U0001F1F9[www.v2nodes.com] ss-IT-1619... #5"
+  name: "\U0001F1EE\U0001F1F9 \u610F\u5927\u5229 | ITA #1"
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.90
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: "\U0001F1EE\U0001F1F9 \u610F\u5927\u5229 | ITA #2"
+  name: "\U0001F1EE\U0001F1F9 \u610F\u5927\u5229 | ITA #5"
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.45
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: "\U0001F1EE\U0001F1F9IT_4|3.4MB/s"
+  name: "\U0001F3F3[www.v2nodes.com] ss- #2"
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.27
   type: ss
-  udp: true
 - cipher: aes-256-gcm
-  name: "\U0001F1EE\U0001F1F9 \u610F\u5927\u5229 | ITA #1"
+  name: "\U0001F1EE\U0001F1F9 \u610F\u5927\u5229 | ITA #4"
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.54
@@ -1783,7 +1727,7 @@ proxies:
   server: 185.164.175.81
   type: ss
 - cipher: aes-256-gcm
-  name: "\U0001F3F3[www.v2nodes.com] ss- #3"
+  name: "\U0001F1EF\U0001F1F5[www.v2nodes.com] ss-JP-1624..."
   password: '123456'
   port: 5555
   server: 47.245.40.193
@@ -1801,6 +1745,12 @@ proxies:
   server: 211.233.33.228
   type: ss
 - cipher: chacha20-ietf-poly1305
+  name: "\U0001F1F3\U0001F1F1[www.v2nodes.com] ss-NL-1625..."
+  password: h4DvY5AJqopnzop4dSuyaegyGqOKNkNz
+  port: 1080
+  server: 213.176.16.147
+  type: ss
+- cipher: chacha20-ietf-poly1305
   name: "\U0001F1F3\U0001F1F1[www.v2nodes.com] ss-NL-1618..."
   password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
   port: 51628
@@ -1813,7 +1763,7 @@ proxies:
   server: 151.241.19.36
   type: ss
 - cipher: aes-256-gcm
-  name: "\U0001F1F3\U0001F1F1[www.v2nodes.com] ss-NL-1614... #1"
+  name: "\U0001F3F3[www.v2nodes.com] ss- #3"
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.241.19.29
@@ -1825,28 +1775,40 @@ proxies:
   server: 82.38.31.46
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: "\U0001F3F3[www.v2nodes.com] ss- #4"
+  name: "\U0001F1F3\U0001F1F1[www.v2nodes.com] ss-NL-1510..."
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 443
   server: 82.38.31.162
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: "\U0001F3F3[www.v2nodes.com] ss- #5"
+  name: "\U0001F1F3\U0001F1F1[www.v2nodes.com] ss-NL-1452..."
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.181
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: "\U0001F1F3\U0001F1F1[www.v2nodes.com] ss-NL-1452..."
+  name: "\U0001F3F3[www.v2nodes.com] ss- #4"
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.216
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: "\U0001F1F3\U0001F1F1[www.v2nodes.com] ss-NL-1452... #1"
+  name: "\U0001F3F3[www.v2nodes.com] ss- #5"
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.207
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: "\U0001F1F3\U0001F1F1[www.v2nodes.com] ss-NL-1452... #1"
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.203
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: "\U0001F1F3\U0001F1F1[www.v2nodes.com] ss-NL-1452... #2"
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 193.29.139.198
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: "\U0001F1F7\U0001F1FA[www.v2nodes.com] ss-RU-1163..."
@@ -1867,13 +1829,13 @@ proxies:
   server: 149.88.106.74
   type: ss
 - cipher: aes-256-gcm
-  name: "\U0001F3F3[www.v2nodes.com] ss- #6"
+  name: "\U0001F1F8\U0001F1EC[www.v2nodes.com] ss-SG-1615... #1"
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.74
   type: ss
 - cipher: aes-256-gcm
-  name: "\U0001F1F8\U0001F1EC[www.v2nodes.com] ss-SG-1615... #1"
+  name: "\U0001F1F8\U0001F1EC[www.v2nodes.com] ss-SG-1615... #2"
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.47
@@ -1885,13 +1847,13 @@ proxies:
   server: 23.230.52.119
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: "\U0001F3F3[www.v2nodes.com] ss- #7"
+  name: "\U0001F1FF\U0001F1E6[www.v2nodes.com] ss-ZA-1336..."
   password: aduB9HGxQHjA2SBMRjkHX6
   port: 443
   server: 102.37.156.224
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: "\U0001F3F3[www.v2nodes.com] ss- #8"
+  name: "\U0001F1FF\U0001F1E6[www.v2nodes.com] ss-ZA-1333..."
   password: Xsy8Ox4yOV3xLlpxtjzs3X
   port: 16233
   server: 102.133.165.160
@@ -1920,121 +1882,7 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: "\U0001F1F2\U0001F1FE[www.v2nodes.com] trojan-MY-..."
-  password: 5931134d1cde66bf83a54acdfebe7ab2
-  port: 443
-  server: 47.250.84.25
-  type: trojan
-- client-fingerprint: chrome
-  name: "\U0001F1ED\U0001F1F0HK_2|1.3MB/s"
-  password: 2902c46c8493
-  port: 443
-  server: ibsdsf.df6h451rh.xin
-  servername: docs.microsoft.com
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  tls: true
-  type: anytls
-  udp: true
-- client-fingerprint: chrome
-  name: "\U0001F1F9\U0001F1FC \U0001F1E8\U0001F1F3 \u53F0\u6E7E | TWN 3"
-  password: 0324fbc29561
-  port: 443
-  server: a54ge.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-- name: "\U0001F1F9\U0001F1FCTW_2|1.7MB/s"
-  password: 2902c46c8493
-  port: 443
-  server: er8u54dh.df6h451rh.xin
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  type: anytls
-  udp: true
-- cipher: aes-256-gcm
-  name: "\U0001F1EE\U0001F1F9 \u610F\u5927\u5229 | ITA #4"
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.18
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  name: "\U0001F1F9\U0001F1FC \U0001F1E8\U0001F1F3 \u53F0\u6E7E | TWN 4"
-  password: 0324fbc29561
-  port: 443
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  servername: px.ads.linkedin.com
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  tls: true
-  type: anytls
-  udp: true
-- auth: YlijfGmWucFyK7CWFSvhzNw9
-  name: "\u53F0\u6E7E4|@ripaojiedian"
-  password: YlijfGmWucFyK7CWFSvhzNw9
-  port: 443
-  server: sky1.tw.fastline0927.com
-  skip-cert-verify: true
-  sni: sky1.tw.fastline0927.com
-  tls: false
-  type: hysteria2
-  udp: true
-- auth: RZFRJEdyQQ3JKgYhzhXjhuX1
-  name: "\u7F8E\u56FD|@ripaojiedian"
-  password: RZFRJEdyQQ3JKgYhzhXjhuX1
-  port: 443
-  server: 143.203.81.124
-  skip-cert-verify: true
-  sni: us1.fastline0927.com
-  tls: false
-  type: hysteria2
-  udp: true
-- auth: LYJ3SvPxkqdHy1HvgeJcPfFU
-  name: "\u97E9\u56FD2|@ripaojiedian"
-  password: LYJ3SvPxkqdHy1HvgeJcPfFU
-  port: 443
-  server: kd1.kr.fastline0927.com
-  skip-cert-verify: true
-  sni: kd1.kr.fastline0927.com
-  tls: false
-  type: hysteria2
-  udp: true
-- auth: h_JYIv3UPQtWnndOyzshsUNJ
-  name: "\u65E5\u672C1|@ripaojiedian"
-  password: h_JYIv3UPQtWnndOyzshsUNJ
-  port: 443
-  server: cn2.jp.fastline0927.com
-  skip-cert-verify: true
-  sni: cn2.jp.fastline0927.com
-  tls: false
-  type: hysteria2
-  udp: true
-- auth: UTMHi2CdZDhmWKEeBcdL9r3q
-  name: "\u65B0\u52A0\u57612|@ripaojiedian"
-  password: UTMHi2CdZDhmWKEeBcdL9r3q
-  port: 443
-  server: 156.59.254.122
-  skip-cert-verify: true
-  sni: sg.zen.fastline0927.com
-  tls: false
-  type: hysteria2
-  udp: true
-- name: "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u5927 | CAN"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 23.227.38.99
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: "\U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU #1"
+- name: "\U0001F1E9\U0001F1EADE_1|1.7MB/s"
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
@@ -2042,36 +1890,182 @@ proxies:
   sni: hk.catxstar.com
   type: trojan
   udp: true
-- name: "\U0001F1F2\U0001F1FE \u9A6C\u6765\u897F\u4E9A | MYS 2"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 2053
-  server: 62.171.141.237
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
-- name: "\U0001F1F2\U0001F1FE \u9A6C\u6765\u897F\u4E9A | MYS 3"
+- name: "\U0001F1EC\U0001F1E7[www.v2nodes.com] trojan-GB-..."
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: 179.43.156.121
+  server: 77.239.98.161
+  skip-cert-verify: true
+  sni: 0o3vr2n5k2.bpuk2026.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: 0o3vr2n5k2.bpuk2026.top
+    path: /images
+- name: "\U0001F1ED\U0001F1F0[www.v2nodes.com] trojan-HK-..."
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 43651efe.cf.877774.xyz
+  skip-cert-verify: true
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: hkk-2-8hhh.ccc3cosmo.top
+    path: /images
+- name: "\U0001F1F2\U0001F1FE[www.v2nodes.com] trojan-MY-..."
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 85.237.207.141
   skip-cert-verify: true
   sni: 44-ml-2.ccc4vortex.top
   type: trojan
-  udp: true
   ws-opts:
     headers:
       Host: 44-ml-2.ccc4vortex.top
     path: /images
+- name: "\U0001F1F2\U0001F1FE[www.v2nodes.com] trojan-MY-... #1"
+  password: 5931134d1cde66bf83a54acdfebe7ab2
+  port: 443
+  server: 47.250.84.25
+  type: trojan
+- name: "\U0001F1F9\U0001F1FC[www.v2nodes.com] trojan-TW-..."
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  sni: zhilegelian444.bpca2026.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: zhilegelian444.bpca2026.top
+    path: /images
+- name: "\U0001F1F9\U0001F1FC[www.v2nodes.com] trojan-TW-... #1"
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: t2w2t2w2.bpca2026.top
+  skip-cert-verify: true
+  sni: t2w2t2w2.bpca2026.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: t2w2t2w2.bpca2026.top
+    path: /images
+- name: "\U0001F1FA\U0001F1F8[www.v2nodes.com] trojan-US-..."
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 172.86.126.128
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- client-fingerprint: chrome
+  name: "\U0001F1ED\U0001F1F0HK_1|1.2MB/s"
+  password: 2902c46c8493
+  port: 443
+  server: ibsdsf.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+- client-fingerprint: chrome
+  name: "\U0001F1F9\U0001F1FC \U0001F1E8\U0001F1F3 \u53F0\u6E7E | TWN 2"
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+- name: "\U0001F1F9\U0001F1FC \u53F0\u6E7E3|@ripaojiedian"
+  password: 2902c46c8493
+  port: 443
+  server: er8u54dh.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+- client-fingerprint: chrome
+  name: "\U0001F1F9\U0001F1FC \u53F0\u6E7E|@ripaojiedian"
+  password: 0324fbc29561
+  port: 443
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+- auth: kmFFq58o-3S3CApfRMdeNjnA
+  name: "\U0001F1F9\U0001F1FCTW_2|5.3MB/s"
+  password: kmFFq58o-3S3CApfRMdeNjnA
+  port: 443
+  server: sky2.tw.fastline0927.com
+  skip-cert-verify: true
+  sni: sky2.tw.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true
+- auth: VY9hhRzFmJB5-lsWGx7BZwop
+  name: "\u53F0\u6E7E7|@ripaojiedian"
+  password: VY9hhRzFmJB5-lsWGx7BZwop
+  port: 443
+  server: se1.tw.fastline0927.com
+  skip-cert-verify: true
+  sni: se1.tw.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true
+- auth: APvw2anQUzbMc2SW8xa4dlyC
+  name: "\u53F0\u6E7E9|@ripaojiedian"
+  password: APvw2anQUzbMc2SW8xa4dlyC
+  port: 443
+  server: xw600.tw.fastinterbf.com
+  skip-cert-verify: true
+  sni: xw600.tw.fastinterbf.com
+  tls: false
+  type: hysteria2
+  udp: true
+- auth: Bo9mapZ4CC6Xb4JQyWIWsyoF
+  name: "\u7F8E\u56FD2|@ripaojiedian"
+  password: Bo9mapZ4CC6Xb4JQyWIWsyoF
+  port: 443
+  server: ra1.us.fastinterbf.com
+  skip-cert-verify: true
+  sni: ra1.us.fastinterbf.com
+  tls: false
+  type: hysteria2
+  udp: true
+- auth: N1_cT1DWTo8QV5q0GckpOynd
+  name: "\U0001F1F2\U0001F1FEMY_1|2.7MB/s"
+  password: N1_cT1DWTo8QV5q0GckpOynd
+  port: 443
+  server: 156.59.62.115
+  skip-cert-verify: true
+  sni: my.zen.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true
+- auth: N9kW-AdFjlHU9gmKKqGa0bxN
+  name: "\U0001F1F0\U0001F1F7 \u97E9\u56FD | KOR #3"
+  password: N9kW-AdFjlHU9gmKKqGa0bxN
+  port: 443
+  server: se1.kr.fastline0927.com
+  skip-cert-verify: true
+  sni: se1.kr.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true
 - alpn:
   - h2
   client-fingerprint: chrome
-  name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761 | SGP #3"
+  name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761 | SGP #1"
   network: xhttp
   port: 443
   server: cdn-genshin-v4-sg.damaoooo.com
@@ -2084,124 +2078,8 @@ proxies:
     host: cdn-genshin-v4-sg.damaoooo.com
     mode: auto
     path: /14fa083f-771a-4b79-82af-e2bc21729dbd
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 9"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 131.196.254.151
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 10"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 45.192.200.133
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  http-opts:
-    headers:
-      Host:
-      - amp-api.games.apple.com
-    path:
-    - /
-  name: "\U0001F1E9\U0001F1EADE_3|2.8MB/s"
-  network: http
-  port: 39011
-  server: 63.189.233.45
-  servername: 63.189.233.45
-  tls: true
-  type: vless
-  udp: true
-  uuid: eb4732c1-b7c4-4dae-8d6d-ca0237fcc831
-  xudp: true
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers: {}
-    path:
-    - /api/v1/stream
-  name: "\U0001F1E9\U0001F1EADE_4|3.0MB/s"
-  network: http
-  port: 80
-  server: 91.98.104.85
-  type: vless
-  udp: true
-  uuid: f3702abe-bf68-4e6f-b9b8-9f109d111a9a
-  xudp: true
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    path:
-    - /x
-  name: "\U0001F1FA\U0001F1F8US_4|4.2MB/s"
-  network: http
-  port: 23567
-  server: 172.245.106.236
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-  xudp: true
-- name: "\U0001F1F0\U0001F1F7KR_1|1.3MB/s"
-  port: 1090
-  server: 121.169.46.116
-  skip-cert-verify: true
-  type: socks5
-  username: T2clM0QlM0Q6
 - client-fingerprint: chrome
-  name: "\U0001F1E9\U0001F1EADE_5|1.5MB/s"
-  network: ws
-  port: 443
-  server: xray-bzvhnc.cranl.net
-  servername: xray-bzvhnc.cranl.net
-  tls: true
-  type: vless
-  uuid: 3f7a9c1e-5b2d-4e8a-9f3c-6d4b8a1e2f07
-  ws-opts:
-    headers:
-      Host: xray-bzvhnc.cranl.net
-    path: /vless
-- name: US_speednode_0027
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: DE_speednode_0003
-  password: None
-  port: 443
-  server: 149.36.50.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: "\U0001F1F7\U0001F1FARU_1|3.5MB/s"
+  name: "\U0001F1F7\U0001F1FARU_1|1.4MB/s"
   network: xhttp
   port: 443
   server: ru1.meowcat.me
@@ -2211,37 +2089,31 @@ proxies:
   udp: true
   uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
   xhttp-opts:
-    host: ru1.meowcat.me
-    mode: auto
     path: /3d1dff6cb6b2
-- alterId: 0
+  xudp: true
+- alpn:
+  - ''
+  alterId: '0'
   cipher: auto
   http-opts:
     headers:
       Host:
-      - down-cdn.dingtalk.com
-    method: GET
+      - www.tno.nl
     path:
-    - /x
-  name: "\U0001F1FA\U0001F1F8US_5|1.3MB/s"
+    - /
+  name: "\U0001F1EB\U0001F1EEFI_1|1.4MB/s"
   network: http
-  port: 52080
-  server: 172.245.106.236
-  skip-cert-verify: true
+  port: 8880
+  server: free3.familysharing.ir
+  skip-cert-verify: false
   tls: false
   type: vmess
   udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-- name: BE_speednode_0001
+  uuid: daac0f43-53d2-e217-033e-3c31ac69a99c
+  xudp: true
+- name: US_speednode_0027
   port: 443
-  server: 146.70.123.98
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: FR_speednode_0007
-  port: 6103
-  server: 87.98.174.157
+  server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
@@ -2253,507 +2125,14 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: NL_speednode_0016
-  password: 'null'
-  port: 9002
-  server: 84.17.47.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: NL_speednode_0021
-  password: None
-  port: 9002
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: NL_speednode_0022
-  port: 9002
-  server: 84.17.47.124
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO_speednode_0024
-  password: None
-  port: 9002
-  server: 193.176.84.24
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: "\U0001F1F8\U0001F1ECSG_4|3.2MB/s"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 3456f1.cloudflare.182682.xyz
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
-- name: "\U0001F1FA\U0001F1F8US_6|4.2MB/s"
-  password: 0632de92-5f0c-495f-abd1-5b8f24805b4e
-  port: 35001
-  server: 104.223.109.230
-  skip-cert-verify: true
-  sni: bing.com
-  type: anytls
-  udp: true
-- name: "\U0001F1F7\U0001F1F4RO_2|3.3MB/s"
-  port: 9002
-  server: 193.176.84.39
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: NL_speednode_0018
-  password: 'null'
-  port: 9002
-  server: 84.17.47.147
-  skip-cert-verify: true
-  sni: 84.17.47.147
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: "\U0001F1F7\U0001F1F4RO_3|3.5MB/s"
-  password: 'null'
-  port: 9002
-  server: 193.176.84.33
-  skip-cert-verify: true
-  sni: 193.176.84.33
-  tls: true
-  type: http
-  username: 'null'
-- name: "\U0001F1F7\U0001F1F4RO_4|2.7MB/s"
-  port: 9002
-  server: 193.176.84.24
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: "\U0001F1FA\U0001F1F8US_7|2.3MB/s"
-  port: 9002
-  server: 138.199.35.212
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: "\U0001F1FA\U0001F1F8US_8|1.8MB/s"
-  port: 9443
-  server: 38.95.111.226
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: "\U0001F1F7\U0001F1F4RO_5|1.2MB/s"
-  port: 9002
-  server: 193.176.84.25
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: "\U0001F1F7\U0001F1F4RO_6|1.0MB/s"
-  port: 9002
-  server: 193.176.84.26
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- name: "\U0001F1F7\U0001F1F4RO_7|1.2MB/s"
-  password: 'null'
-  port: 9002
-  server: 193.176.84.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: "\U0001F1EE\U0001F1F9IT_7|2.4MB/s"
-  password: JdFlrZhqHP
-  port: 1080
-  server: 69.16.157.244
-  type: socks5
-  username: ufCobhydz4Wd
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  encryption: none
-  name: "\U0001F1FA\U0001F1F8US_9|1.2MB/s"
-  network: xhttp
-  port: 443
-  server: ccc.88-02.kdns.fr
-  servername: ccc.88-02.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-  xhttp-opts:
-    host: ccc.88-02.kdns.fr
-    mode: auto
-    path: /nD2OP0o6gTVDnxlb
-  xudp: true
-- ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
-  mtu: 1280
-  name: "\U0001F1E8\U0001F1F3CN_1|2.7MB/s"
-  password: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
-  port: 8742
-  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 0
-  - 0
-  - 0
-  server: 8.6.112.207
-  skip-cert-verify: false
-  tls: false
-  type: wireguard
-- ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
-  mtu: 1280
-  name: "\U0001F1E8\U0001F1F3CN_2|1.8MB/s"
-  port: 928
-  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 0
-  - 0
-  - 0
-  server: 8.6.112.23
-  type: wireguard
-  udp: true
-- ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
-  mtu: 1280
-  name: "\U0001F1E8\U0001F1F3CN_3|1.3MB/s"
-  port: 955
-  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 0
-  - 0
-  - 0
-  server: 8.6.112.100
-  type: wireguard
-  udp: true
-- ip: 172.16.0.2/32
-  keepalive: '5'
-  mtu: 1280
-  name: "\U0001F1E8\U0001F1F3CN_4|4.1MB/s"
-  persistent-keepalive: '5'
-  port: 500
-  private-key: SLQM1iGPVovYSVkSPiyHJo7for5BfVoXBdhB+mPFxUE=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 220
-  - 50
-  - 126
-  server: 162.159.192.5
-  type: wireguard
-  udp: true
-  wnoise: quic
-  wnoisecount: '5'
-  wnoisedelay: '5'
-  wpayloadsize: 40-90
-- ip: 172.16.0.2/32
-  mtu: 1380
-  name: "\u2753Other_1|2.8MB/s"
-  port: 2371
-  presharedkey: ''
-  private-key: CBMxaub4dG7Q9W91x4+lUCqtF9eV1BN+4osBfWZNXHs=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 225
-  - 17
-  - 205
-  server: 162.159.195.4
-  type: wireguard
-  udp: true
-- ip: 172.16.0.2/32
-  keepalive: '5'
-  mtu: 1280
-  name: "\U0001F1E8\U0001F1F3CN_5|1.2MB/s"
-  persistent-keepalive: '5'
-  port: 4500
-  private-key: QN9e//MZcXBdaz7vDo7hX6tY5xh2yFzlActftLGlA10=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 255
-  - 89
-  - 117
-  server: 162.159.192.1
-  type: wireguard
-  udp: true
-  wnoise: quic
-  wnoisecount: '5'
-  wnoisedelay: '5'
-  wpayloadsize: 40-90
-- name: "\U0001F1F7\U0001F1F4RO_8|2.6MB/s"
-  port: 9002
-  server: 193.176.84.27
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- name: "\U0001F1F7\U0001F1F4RO_9|2.4MB/s"
-  port: 9002
-  server: 193.176.84.36
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: "\U0001F1F7\U0001F1F4RO_12|1.0MB/s"
-  port: 9002
-  server: 193.176.84.40
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- name: "\U0001F1F7\U0001F1F4RO_11|1.6MB/s"
-  port: 9002
-  server: 193.176.84.34
-  skip-cert-verify: true
-  tls: true
-  type: http
-- cipher: chacha20-ietf-poly1305
-  name: "\U0001F1F3\U0001F1F1NL_7|4.5MB/s"
-  password: h4DvY5AJqopnzop4dSuyaegyGqOKNkNz
-  port: 1080
-  server: 213.176.16.147
-  type: ss
-  udp: true
-- name: "\U0001F1F2\U0001F1FDMX_1|3.5MB/s"
-  password: VvUAFi2E
-  port: 62000
-  server: 72.57.228.30
-  skip-cert-verify: true
-  type: socks5
-  username: UBXich0K
-- name: "\U0001F1F2\U0001F1FDMX_2|2.0MB/s"
-  password: VvUAFi2E
-  port: 62000
-  server: 72.57.228.87
-  skip-cert-verify: true
-  type: socks5
-  username: UBXich0K
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: none
-  name: "\U0001F1F7\U0001F1FARU_2|2.4MB/s"
-  network: xhttp
-  port: 443
-  server: 48.102.213.255
-  servername: ru1.meowcat.me
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
-  xhttp-opts:
-    host: ru1.meowcat.me
-    mode: auto
-    path: /3d1dff6cb6b2
-  xudp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: "\U0001F1FA\U0001F1F8US_10|1.9MB/s"
-  network: xhttp
-  port: 443
-  server: rrr.260920-006.ccwu.cc
-  servername: rrr.260920-006.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
-  xhttp-opts:
-    host: rrr.260920-006.ccwu.cc
-    mode: auto
-    path: /NgInAz8EvgxBHueA9ne8tqLzLX
-- alpn:
-  - h2
-  client-fingerprint: ios
-  name: "\U0001F1EC\U0001F1E7GB_2|1.8MB/s"
-  password: 5GLNLmNZFM
-  port: 2095
-  server: 159.194.246.98
-  skip-cert-verify: false
-  sni: 159.194.246.98
-  type: trojan
-  udp: true
-- name: "\U0001F1EF\U0001F1F5JP_1|3.2MB/s"
-  password: J5rM2xL9
-  port: 42000
-  server: 103.248.150.238
-  skip-cert-verify: true
-  type: socks5
-  username: tB4vN7qP
-- alpn:
-  - h2
-  client-fingerprint: ios
-  name: "\U0001F1F3\U0001F1F1NL_8|2.8MB/s"
-  password: 5GLNLmNZFM
-  port: 2053
-  server: 159.194.246.98
-  skip-cert-verify: false
-  sni: 159.194.246.98
-  type: trojan
-  udp: true
-- encryption: mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g
-  http-opts:
-    headers:
-      Host:
-      - render.com
-    path:
-    - /
-  name: "\U0001F1E9\U0001F1EADE_9|2.9MB/s"
-  network: http
-  port: 22
-  server: dev.rivenbrook.com
-  type: vless
-  udp: true
-  uuid: 040080b0-dbf1-00ff-861f-9f7a794e1976
-  xudp: true
-- name: "\U0001F1F9\U0001F1EDTH_1|1.2MB/s"
-  password: YlRoWvE0dL_cUqS94wPeKnA4
-  port: 62000
-  server: 87.84.49.206
-  skip-cert-verify: true
-  type: socks5
-  username: ks878449260d
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  encryption: none
-  name: "\U0001F1EA\U0001F1EAEE_1|2.9MB/s"
-  network: xhttp
-  port: 443
-  server: ee.lockaway.top
-  servername: ee.lockaway.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: 498caca5-db82-4aa5-aae3-2461f3985365
-  xhttp-opts:
-    host: ee.lockaway.top
-    mode: auto
-    path: /api/v2/stream/
-    reuse-settings:
-      c-max-reuse-times: '0'
-      h-keep-alive-period: 0
-      h-max-request-times: 600-900
-      h-max-reusable-secs: 1800-3000
-      max-concurrency: 16-32
-      max-connections: '0'
-    sc-max-each-post-bytes: 1000000
-    sc-min-posts-interval-ms: 30
-    x-padding-bytes: 100-1000
-  xudp: true
-- name: "\U0001F1ED\U0001F1F0HK_3|3.0MB/s"
-  password: admin
-  port: 8899
-  server: 47.242.19.215
-  skip-cert-verify: true
-  type: socks5
-  username: admin
-- name: "\U0001F1ED\U0001F1F0HK_4|1.7MB/s"
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  port: 31003
-  server: 2.26.204.46
-  skip-cert-verify: true
-  type: socks5
-  username: socks
-- name: "\U0001F1E8\U0001F1F2CM_1|1.9MB/s"
-  port: 8090
-  server: 102.244.78.61
-  skip-cert-verify: true
-  type: http
-- name: "\U0001F1F9\U0001F1EDTH_2|2.3MB/s"
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-  port: 42000
-  server: 103.14.164.202
-  skip-cert-verify: true
-  type: socks5
-  username: route164JIa2CBPxfy
-- name: "\U0001F1FA\U0001F1F8US_11|2.8MB/s"
-  password: d0rfia3gczd6
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_9221adb1-zone-isp_proxy1-ip-31.204.22.113
-- name: "\U0001F1E9\U0001F1EADE_10|3.6MB/s"
+- name: "\U0001F1E9\U0001F1EADE_4|1.1MB/s"
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-- name: "\U0001F1FA\U0001F1F8US_12|2.9MB/s"
-  password: 8ad5eunh3y35
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_73a5da09-zone-isp_proxy2-ip-31.204.22.93
-- name: "\U0001F1FA\U0001F1F8US_13|2.8MB/s"
-  password: zy2hmqcbqn3e
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_2001fd84-zone-isp_proxy1-ip-158.46.197.241
-- name: "\U0001F1FA\U0001F1F8US_14|2.1MB/s"
-  password: wxm83mqupmpl
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_4f3e0f76-zone-isp_proxy1-ip-72.56.164.160
-- name: "\U0001F1FA\U0001F1F8US_15|2.3MB/s"
-  password: 8h8yiwjh7k1k
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_13d646af-zone-isp_proxy1-ip-176.100.139.152
-- name: "\U0001F1FA\U0001F1F8US_16|2.8MB/s"
-  password: lloe5qsu194c
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_e5e77144-zone-isp_proxy1-ip-92.112.88.166
-- name: "\U0001F1F8\U0001F1ECSG_5|1.1MB/s"
-  password: 8ajed28p064z
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_e2492c71-zone-isp_proxy1-ip-178.171.23.238
-- name: "\U0001F1E7\U0001F1F7BR_1|1.2MB/s"
-  password: 'null'
-  port: 443
-  server: 134.65.17.77
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
 - fingerprint: ''
-  name: "\U0001F1EB\U0001F1F7FR_3|3.7MB/s"
+  name: "\U0001F1EB\U0001F1F7FR_1|1.8MB/s"
   password: dongtaiwang.com
   port: 23550
   server: ip5.934618.xyz
@@ -2762,111 +2141,263 @@ proxies:
   type: anytls
   udp: true
   username: dongtaiwang.com
-- name: "\U0001F1E8\U0001F1E6CA_1|2.5MB/s"
-  port: 9443
-  server: 198.44.157.19
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: "\U0001F1FA\U0001F1F8US_17|2.1MB/s"
-  password: 9p27ahf20ga4
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_f9afca3e-zone-isp_proxy1-ip-31.204.24.222
-- name: "\U0001F1E6\U0001F1F1AL_1|1.6MB/s"
+- name: "\U0001F1E6\U0001F1F1AL_1|1.2MB/s"
   port: 443
   server: 87.120.103.242
   skip-cert-verify: true
   tls: true
   type: http
-- name: "\U0001F1E7\U0001F1ECBG_1|1.8MB/s"
-  port: 443
-  server: 109.204.88.17
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: "\U0001F1E8\U0001F1FECY_1|2.1MB/s"
+- name: BR_speednode_0002
+  password: None
   port: 9443
-  server: 46.199.75.105
+  server: 152.233.16.174
   skip-cert-verify: true
   tls: true
   type: http
-- name: "\U0001F1FA\U0001F1F8US_18|1.3MB/s"
-  password: vao32zc16ysw
-  port: 44445
-  server: brd.superproxy.io
+  udp: true
+- name: "\U0001F1FA\U0001F1F8US_1|2.0MB/s"
+  port: 443
+  server: 149.88.21.129
   skip-cert-verify: true
   tls: true
   type: http
-  username: brd-customer-hl_151cd310-zone-isp_proxy1-ip-31.105.180.68
-- name: "\U0001F1EC\U0001F1E7 \u82F1\u56FD | GBR"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 88.218.92.205
-  skip-cert-verify: true
-  sni: 0o3vr2n5k2.bpuk2026.top
-  type: trojan
   udp: true
+  x-toolall-mihomo: true
+- client-fingerprint: firefox
+  name: "\U0001F1FA\U0001F1F8US_2|2.7MB/s"
+  network: ws
+  port: 8443
+  server: 104.19.52.70
+  servername: edge-fef90023.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
   ws-opts:
     headers:
-      Host: 0o3vr2n5k2.bpuk2026.top
-    path: /images
-- name: "\U0001F1EC\U0001F1E7 \u82F1\u56FD | GBR 2"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 165.22.87.79
-  skip-cert-verify: true
-  sni: 0o3vr2n5k2.bpuk2026.top
-  type: trojan
+      Host: edge-fef90023.pages.dev
+      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/534.3
+        (KHTML, like Gecko) Chrome/6.0.472.63 Safari/534.3
+    path: /
+  xudp: true
+- ip: 172.16.0.2/32
+  mtu: 1380
+  name: "\U0001F1E8\U0001F1F3CN_1|1.8MB/s"
+  port: 3581
+  presharedkey: ''
+  private-key: 2FaqTm+aXdVK00dvbeuMW/t741BWYu9lNOOVtMI4R3Y=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 80
+  - 103
+  - 64
+  server: 162.159.192.11
+  type: wireguard
   udp: true
+- alpn:
+  - h2
+  client-fingerprint: qq
+  encryption: none
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 67h2o3erm0t9imsj
+  name: "\U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU 3"
+  network: grpc
+  port: 443
+  server: 187.55.160.52
+  servername: thistle-reach.cdn.cachefleet.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7ea5cbf3-79eb-40f2-98d1-d50e51a6e3e5
+  xudp: true
+- alpn:
+  - h3
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: "\U0001F1EB\U0001F1F7FR_2|1.8MB/s"
+  network: xhttp
+  port: 8443
+  server: 201.10.72.67
+  servername: mama1455.baklajann.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7df34350-ff59-41a2-a5b4-cb6d335f7c0d
+  xhttp-opts:
+    host: mama1455.baklajann.ru
+    mode: auto
+    reuse-settings:
+      c-max-reuse-times: '0'
+      h-keep-alive-period: 0
+      h-max-request-times: 600-900
+      h-max-reusable-secs: 1800-3000
+      max-concurrency: '0'
+      max-connections: '4'
+  xudp: true
+- encryption: none
+  name: "\U0001F1FA\U0001F1F8US_3|1021KB/s"
+  network: ws
+  port: 2052
+  server: 45.131.209.239
+  type: vless
+  udp: true
+  uuid: 50414e45-4c5f-5a45-5553-2f2dd630eb13
   ws-opts:
     headers:
-      Host: 0o3vr2n5k2.bpuk2026.top
-    path: /images
-- name: "\U0001F1EC\U0001F1E7 \u82F1\u56FD | GBR 3"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+      Host: 49zbw8e1u7ps.samanlolom3.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/55.0.2883.87 Safari/537.36
+    path: /stream/PANEL_ZEUS/2f2dd630eb13
+  xudp: true
+- down: ''
+  fingerprint: ''
+  name: "\U0001F1E9\U0001F1EADE_5|4.6MB/s"
+  obfs: ''
+  obfs-password: ''
+  password: 96c05d38-f509-4968-8970-4a11918983ec
   port: 443
-  server: eukhost.com
-  skip-cert-verify: true
-  sni: 0o3vr2n5k2.bpuk2026.top
-  type: trojan
+  server: 177.3.221.167
+  skip-cert-verify: false
+  sni: de-reserv.alderfield.apruxdomain.xyz
+  type: hysteria2
+  up: ''
+- name: "\U0001F1F9\U0001F1EDTH_2|1.3MB/s"
+  network: ws
+  port: 80
+  server: aisplay.ais.co.th
+  servername: d18hybc8il36ui.cloudfront.net
+  type: vless
   udp: true
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
   ws-opts:
     headers:
-      Host: 0o3vr2n5k2.bpuk2026.top
-    path: /images
-- name: "\U0001F1EC\U0001F1E7 \u82F1\u56FD | GBR 4"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+      Host: d18hybc8il36ui.cloudfront.net
+      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 6.1; de-DE) AppleWebKit/534.17
+        (KHTML, like Gecko) Chrome/10.0.649.0 Safari/534.17
+    path: /zaya
+  xudp: true
+- name: "\U0001F1E9\U0001F1EADE_7|2.2MB/s"
   port: 443
-  server: 77.239.98.161
+  server: 54.93.37.151
   skip-cert-verify: true
-  sni: 0o3vr2n5k2.bpuk2026.top
-  type: trojan
+  tls: true
+  type: http
+- down: ''
+  fingerprint: ''
+  name: "\U0001F1FA\U0001F1F8US_5|4.7MB/s"
+  obfs: ''
+  obfs-password: ''
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 50246
+  server: 108.181.17.92
+  skip-cert-verify: true
+  sni: api.push.apple.com
+  type: hysteria2
+  up: ''
+- client-fingerprint: chrome
+  name: "\U0001F1F3\U0001F1F1NL_3|1.7MB/s"
+  network: ws
+  port: 443
+  server: 172.67.141.182
+  servername: 6qwoom7kdrcoan3ui4ra5dy.pages.dev
+  tls: true
+  type: vless
   udp: true
+  uuid: ce440dcf-e570-4a50-af37-bf588ee8a988
   ws-opts:
     headers:
-      Host: 0o3vr2n5k2.bpuk2026.top
-    path: /images
-- alterId: 0
+      Host: 6qwoom7kdrcoan3ui4ra5dy.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/62.0.3202.89 Safari/537.36
+    path: /vl/KSPdmco70dfoXFS292o2Nv6yPt?ed=2560#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+  xudp: true
+- name: "\U0001F1EC\U0001F1F7GR_1|2.5MB/s"
+  port: 443
+  server: 149.22.85.65
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: "\U0001F1F3\U0001F1F1NL_4|1.0MB/s"
+  port: 9443
+  server: 149.36.51.161
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: "\U0001F1FA\U0001F1F8US_6|2.9MB/s"
+  port: 8443
+  server: 45.150.164.18
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: "\U0001F1EE\U0001F1EAIE_1|2.4MB/s"
+  port: 443
+  server: 149.88.96.12
+  skip-cert-verify: true
+  tls: true
+  type: http
+- auth: Hy2@66.154.102.29#Secure
+  name: "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u5927 | CAN"
+  password: Hy2@66.154.102.29#Secure
+  port: 8444
+  server: 66.154.102.29
+  skip-cert-verify: true
+  sni: www.microsoft.com
+  type: hysteria2
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  name: "\U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU #1"
+  network: xhttp
+  port: 443
+  server: 212.16.92.54
+  servername: mother-earth.fyi
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6cf23cdc-8797-473d-9fc6-634a76439cf9
+  xhttp-opts:
+    host: mother-earth.fyi
+    mode: packet-up
+    path: /api/v1/uploadFile
+    x-padding-bytes: 100-1000
+    x-padding-key: _dc
+    x-padding-method: tokenish
+    x-padding-obfs-mode: true
+    x-padding-placement: query
+- alpn:
+  - ''
+  alterId: 0
   cipher: auto
-  name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F | HKG #1"
-  network: ws
-  port: 36703
-  server: 47.244.120.197
+  name: "\U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU 2"
+  port: 10443
+  server: farsh.barfobaroon.ir
   skip-cert-verify: true
   tls: false
   type: vmess
   udp: true
-  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
-  ws-opts:
-    path: /arki
+  uuid: 93167556-bd88-4571-90c3-71e31d7a3bc9
+- cipher: chacha20-ietf-poly1305
+  name: "\U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU #4"
+  password: xMrq6WUbqFW0cYpxrX4vSXHSmV6PurRV
+  port: 1202
+  server: 5.202.8.245
+  type: ss
+  udp: true
+- alpn:
+  - h2
+  name: "\U0001F1EC\U0001F1E7 \u82F1\u56FD | GBR"
+  password: 5GLNLmNZFM
+  port: 2095
+  server: 159.194.246.98
+  skip-cert-verify: true
+  sni: 159.194.246.98
+  type: trojan
+  udp: true
 - alterId: 0
   cipher: auto
   name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F | HKG #2"
@@ -2883,127 +2414,77 @@ proxies:
       Host: 47.244.120.197
     path: /arki
 - name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F | HKG 3"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  password: 0324fbc29561
   port: 443
-  server: 165.245.181.78
+  server: 5641sdds.df6h451rh.xin
   skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-    path: /images
-- name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F | HKG 4"
+  sni: images.ctfassets.net
+  type: anytls
+- alterId: 0
+  cipher: auto
+  name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F | HKG #3"
   network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 2096
-  server: 23.147.232.7
-  skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-    path: /images
-- name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F | HKG 5"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 8443
-  server: 91.99.169.165
-  skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-    path: /images
-- name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F | HKG 6"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 2053
-  server: 179.255.123.150
-  skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-    path: /images
-- name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F | HKG 7"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: 141.98.41.28
+  server: 47.86.90.31
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
   skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  type: trojan
+  tls: true
+  type: vmess
   udp: true
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
   ws-opts:
     headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-    path: /images
-- name: "\U0001F1F2\U0001F1FE \u9A6C\u6765\u897F\u4E9A | MYS"
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+    path: /ws-vmess
+- client-fingerprint: chrome
+  name: "\U0001F1EE\U0001F1F3 \u5370\u5EA6 | IND #1"
   network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: 64.226.100.119
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
-- name: "\U0001F1F2\U0001F1FE \u9A6C\u6765\u897F\u4E9A | MYS 4"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 85.237.207.141
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
-- name: "\U0001F1F2\U0001F1FE \u9A6C\u6765\u897F\u4E9A | MYS 5"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 46.250.244.12
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
-- client-fingerprint: firefox
-  name: "\U0001F1F3\U0001F1F1 \u8377\u5170 | NLD #3"
-  network: xhttp
-  port: 443
-  server: 81.17.154.38
-  servername: ru-nltw1.wemakecode.ru
+  server: cdn2.plumstatic.com
+  servername: cdn2.plumstatic.com
   tls: true
   type: vless
   udp: true
-  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
-  xhttp-opts:
-    host: ru-nltw1.wemakecode.ru
-    mode: auto
-    path: /api/v2/nl-xhttp/
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  ws-opts:
+    headers:
+      Host: cdn2.plumstatic.com
+    path: /ws
+- auth: vps_hy2_password_2026
+  name: "\U0001F1EF\U0001F1F5 \u65E5\u672C | JPN #1"
+  password: vps_hy2_password_2026
+  port: 8443
+  server: 38.47.105.5
+  skip-cert-verify: true
+  sni: bing.com
+  tls: false
+  type: hysteria2
+- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
+  name: "\U0001F1F0\U0001F1F7 \u97E9\u56FD | KOR #1"
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 13.124.183.181
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- alterId: 0
+  cipher: auto
+  name: "\U0001F1F0\U0001F1F7 \u97E9\u56FD | KOR #2"
+  network: ws
+  port: 23620
+  server: 161.118.136.62
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  ws-opts:
+    path: /
 - alpn:
   - h2
   client-fingerprint: chrome
-  name: "\U0001F1F3\U0001F1F1 \u8377\u5170 | NLD #4"
+  name: "\U0001F1F3\U0001F1F1 \u8377\u5170 | NLD #1"
   network: xhttp
   port: 443
   server: 196.240.5.22
@@ -3015,181 +2496,239 @@ proxies:
   xhttp-opts:
     mode: auto
     path: /
-- name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761 | SGP 2"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+- client-fingerprint: chrome
+  name: "\U0001F1F3\U0001F1F1 \u8377\u5170 | NLD #3"
+  network: xhttp
   port: 443
-  server: 206.189.151.133
-  skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-    path: /images
-- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
-  name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761 | SGP #4"
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 13.212.21.192
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
-- name: "\U0001F1F9\U0001F1FC \U0001F1E8\U0001F1F3 \u53F0\u6E7E | TWN"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: t2w2t2w2.bpca2026.top
-  skip-cert-verify: true
-  sni: t2w2t2w2.bpca2026.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: t2w2t2w2.bpca2026.top
-    path: /images
-- name: "\U0001F1F9\U0001F1FC \U0001F1E8\U0001F1F3 \u53F0\u6E7E | TWN 2"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-  sni: zhilegelian444.bpca2026.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: zhilegelian444.bpca2026.top
-    path: /images
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 159.195.76.131
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 2"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 141.98.41.80
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #3"
-  password: qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3
-  port: 443
-  server: 186.241.106.5
-  skip-cert-verify: true
-  sni: 186.241.106.5
-  type: trojan
-  udp: true
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 4"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 193.219.97.183
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #5"
-  network: tcp
-  port: 35546
-  server: 104.194.132.107
-  tls: false
+  server: 201.34.142.108
+  tls: true
   type: vless
   udp: true
-  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  xhttp-opts:
+    mode: auto
+    path: /assets/nlrelay01/
+- alpn:
+  - h2
+  name: "\U0001F1F3\U0001F1F1 \u8377\u5170 | NLD 4"
+  password: 5GLNLmNZFM
+  port: 2053
+  server: 159.194.246.98
+  skip-cert-verify: true
+  sni: 159.194.246.98
+  type: trojan
+  udp: true
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: "\U0001F1F7\U0001F1FA \u4FC4\u7F57\u65AF | RUS #1"
+  network: xhttp
+  port: 443
+  server: ru1.meowcat.me
+  servername: ru1.meowcat.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  xhttp-opts:
+    host: ru1.meowcat.me
+    mode: auto
+    path: /3d1dff6cb6b2
+- client-fingerprint: chrome
+  name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761 | SGP #2"
+  network: ws
+  port: 2087
+  server: www.vmware.com
+  servername: v7-e4v.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
   ws-opts:
+    headers:
+      Host: v7-e4v.pages.dev
     path: /
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 7"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+- name: "\U0001F1F9\U0001F1FC \U0001F1E8\U0001F1F3 \u53F0\u6E7E | TWN"
+  password: 4c5cde65-1d74-4657-9813-85fa09d0107f
   port: 443
-  server: 141.98.41.29
+  server: theme.lovehk.xyz
   skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
+  sni: theme.lovehk.xyz
+  type: anytls
   udp: true
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #1"
+  network: http
+  port: 23567
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 3"
+  network: grpc
+  port: 443
+  server: u.1126-4.kdns.fr
+  servername: u.1126-4.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #6"
+  network: ws
+  port: 2083
+  server: 104.21.87.20
+  servername: cdn.crackerbinam.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 47525ee4-b128-444a-bcc6-95917b5e2053
   ws-opts:
     headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 8"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+      Host: cdn.crackerbinam.org
+    path: /connect-a7b2
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 7"
+  network: grpc
   port: 443
-  server: 172.86.126.128
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
+  server: kkkkk.1126-4.kdns.fr
+  servername: kkkkk.1126-4.kdns.fr
+  tls: true
+  type: vless
   udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 8"
+  network: grpc
+  port: 443
+  server: kkkkkk.1126-4.kdns.fr
+  servername: kkkkkk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 9"
+  network: grpc
+  port: 443
+  server: kkkk.1126-4.kdns.fr
+  servername: kkkk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
 - name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 11"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  password: 2f21df75-07dd-4205-a040-d2a56fe82be2
   port: 443
-  server: 35.78.169.69
+  server: signal.lovehk.xyz
   skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
+  sni: signal.lovehk.xyz
+  type: anytls
   udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 12"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 8443
-  server: 216.238.79.83
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #11"
+  network: xhttp
+  port: 443
+  server: ooo.000-3.kdns.fr
+  servername: ooo.000-3.kdns.fr
+  tls: true
+  type: vless
   udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
+  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
+  xhttp-opts:
+    host: ooo.000-3.kdns.fr
+    mode: auto
+    path: /QXmGxE0L5EiNTZSLayF79ecS
 - name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 13"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  password: 0324fbc29561
   port: 443
-  server: 5.181.158.96
+  server: sdf65h46wr.df6h451rh.xin
   skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
+  sni: images.ctfassets.net
+  type: anytls
   udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
+- cipher: aes-256-cfb
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #12"
+  password: amazonskr05
+  port: 443
+  server: 43.110.53.59
+  type: ss
+  udp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 15"
+  network: grpc
+  port: 443
+  server: kkkkkkk.1126-4.kdns.fr
+  servername: kkkkkkk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 16"
+  network: grpc
+  port: 443
+  server: uuuuu.1126-4.kdns.fr
+  servername: uuuuu.1126-4.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
 - alpn:
   - h3
   client-fingerprint: chrome
-  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #14"
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #15"
   network: xhttp
   port: 443
   server: cccc.88-02.kdns.fr
@@ -3202,340 +2741,191 @@ proxies:
     host: cccc.88-02.kdns.fr
     mode: auto
     path: /czTFOTUIUFby5SWG0UxqQZDet5H
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 15"
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #16"
   network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 107.170.49.53
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 16"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 206.189.146.48
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 18"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 104.248.153.206
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- client-fingerprint: chrome
-  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #19"
-  network: ws
-  port: 443
-  server: guessable-turnpikes.cdn-content.com
-  servername: guessable-turnpikes.cdn-content.com
+  port: 2083
+  server: cdn.crackerbinam.org
+  servername: cdn.crackerbinam.org
   tls: true
   type: vless
   udp: true
-  uuid: 977a195d-42cd-4ebe-be36-19eb15ce79fb
+  uuid: 47525ee4-b128-444a-bcc6-95917b5e2053
   ws-opts:
     headers:
-      Host: guessable-turnpikes.cdn-content.com
-    path: /ws
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 20"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+      Host: cdn.crackerbinam.org
+    path: /connect-a7b2
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 20"
+  network: grpc
   port: 443
-  server: 43651efe.cf.877774.xyz
-  skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  type: trojan
+  server: kk.1126-4.kdns.fr
+  servername: kk.1126-4.kdns.fr
+  tls: true
+  type: vless
   udp: true
-  ws-opts:
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-    path: /images
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 21"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 132.243.28.205
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 22"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 2087
-  server: 47.250.81.46
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
 - name: "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u5927 | CAN #1"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  password: Hy2
   port: 443
-  server: 23.227.38.99
+  server: 66.154.102.29
   skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
+  sni: www.microsoft.com
+  tls: false
+  type: hysteria2
+- alterId: 0
+  cipher: auto
+  name: "\U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU #2"
+  network: tcp
+  port: 10443
+  server: farsh.barfobaroon.ir
+  tls: false
+  type: vmess
+  uuid: 93167556-bd88-4571-90c3-71e31d7a3bc9
+- alpn:
+  - h2
+  client-fingerprint: qq
+  grpc-opts:
+    grpc-service-name: ''
+  name: "\U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU #3"
+  network: grpc
+  port: 443
+  server: 187.55.160.52
+  servername: thistle-reach.cdn.cachefleet.com
+  tls: true
+  type: vless
+  uuid: 7ea5cbf3-79eb-40f2-98d1-d50e51a6e3e5
 - name: "\U0001F1EC\U0001F1E7 \u82F1\u56FD | GBR #1"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 88.218.92.205
+  password: 5GLNLmNZFM
+  port: 2095
+  server: 159.194.246.98
   skip-cert-verify: true
-  sni: 0o3vr2n5k2.bpuk2026.top
+  sni: 159.194.246.98
   type: trojan
-- name: "\U0001F1EC\U0001F1E7 \u82F1\u56FD | GBR #2"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 165.22.87.79
-  skip-cert-verify: true
-  sni: 0o3vr2n5k2.bpuk2026.top
-  type: trojan
-- name: "\U0001F1EC\U0001F1E7 \u82F1\u56FD | GBR #3"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: eukhost.com
-  skip-cert-verify: true
-  sni: 0o3vr2n5k2.bpuk2026.top
-  type: trojan
-- name: "\U0001F1EC\U0001F1E7 \u82F1\u56FD | GBR #4"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 77.239.98.161
-  skip-cert-verify: true
-  sni: 0o3vr2n5k2.bpuk2026.top
-  type: trojan
-- name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F | HKG #3"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 165.245.181.78
-  skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  type: trojan
-- name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F | HKG #4"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 2096
-  server: 23.147.232.7
-  skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  type: trojan
-- name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F | HKG #5"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 8443
-  server: 91.99.169.165
-  skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  type: trojan
-- name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F | HKG #6"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+- name: "\U0001F1F3\U0001F1F1 \u8377\u5170 | NLD #4"
+  password: 5GLNLmNZFM
   port: 2053
-  server: 179.255.123.150
+  server: 159.194.246.98
   skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
+  sni: 159.194.246.98
   type: trojan
-- name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F | HKG #7"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #3"
+  network: grpc
   port: 443
-  server: 141.98.41.28
-  skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  type: trojan
-- name: "\U0001F1F2\U0001F1FE \u9A6C\u6765\u897F\u4E9A | MYS #1"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  server: u.1126-4.kdns.fr
+  servername: u.1126-4.kdns.fr
+  tls: true
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #7"
+  network: grpc
   port: 443
-  server: 64.226.100.119
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-- name: "\U0001F1F2\U0001F1FE \u9A6C\u6765\u897F\u4E9A | MYS #2"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 2053
-  server: 62.171.141.237
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-- name: "\U0001F1F2\U0001F1FE \u9A6C\u6765\u897F\u4E9A | MYS #3"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  server: kkkkk.1126-4.kdns.fr
+  servername: kkkkk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #8"
+  network: grpc
   port: 443
-  server: 179.43.156.121
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-- name: "\U0001F1F2\U0001F1FE \u9A6C\u6765\u897F\u4E9A | MYS #4"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  server: kkkkkk.1126-4.kdns.fr
+  servername: kkkkkk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #9"
+  network: grpc
   port: 443
-  server: 85.237.207.141
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-- name: "\U0001F1F2\U0001F1FE \u9A6C\u6765\u897F\u4E9A | MYS #5"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  server: kkkk.1126-4.kdns.fr
+  servername: kkkk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #13"
+  network: grpc
   port: 443
-  server: 46.250.244.12
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-- name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761 | SGP #2"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  server: kkkkkkk.1126-4.kdns.fr
+  servername: kkkkkkk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #14"
+  network: grpc
   port: 443
-  server: 206.189.151.133
-  skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  type: trojan
-- name: "\U0001F1F9\U0001F1FC \U0001F1E8\U0001F1F3 \u53F0\u6E7E | TWN #1"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  server: uuuuu.1126-4.kdns.fr
+  servername: uuuuu.1126-4.kdns.fr
+  tls: true
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #18"
+  network: grpc
   port: 443
-  server: t2w2t2w2.bpca2026.top
-  skip-cert-verify: true
-  sni: t2w2t2w2.bpca2026.top
-  type: trojan
-- name: "\U0001F1F9\U0001F1FC \U0001F1E8\U0001F1F3 \u53F0\u6E7E | TWN #2"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  server: kk.1126-4.kdns.fr
+  servername: kk.1126-4.kdns.fr
+  tls: true
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+- name: BE_speednode_0001
   port: 443
-  server: zhilegelian444.bpca2026.top
+  server: 146.70.123.98
   skip-cert-verify: true
-  sni: zhilegelian444.bpca2026.top
-  type: trojan
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #1"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 159.195.76.131
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #2"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 141.98.41.80
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #4"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 193.219.97.183
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #7"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 141.98.41.29
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #8"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 172.86.126.128
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #9"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 131.196.254.151
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #10"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 45.192.200.133
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #11"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 35.78.169.69
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #12"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 8443
-  server: 216.238.79.83
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #13"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 5.181.158.96
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #15"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 107.170.49.53
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #16"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 206.189.146.48
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #18"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 104.248.153.206
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #20"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 43651efe.cf.877774.xyz
-  skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  type: trojan
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #21"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 132.243.28.205
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA #22"
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 2087
-  server: 47.250.81.46
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: BR_speednode_0002
+  tls: true
+  type: http
+  udp: true
+- name: DE_speednode_0003
   password: None
-  port: 9443
-  server: 152.233.16.174
+  port: 443
+  server: 149.36.50.1
   skip-cert-verify: true
   tls: true
   type: http
@@ -3558,6 +2948,13 @@ proxies:
 - name: DK_speednode_0006
   port: 9002
   server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: FR_speednode_0007
+  port: 6103
+  server: 87.98.174.157
   skip-cert-verify: true
   tls: true
   type: http
@@ -3592,6 +2989,15 @@ proxies:
   type: http
   udp: true
   username: 'null'
+- name: NL_speednode_0016
+  password: 'null'
+  port: 9002
+  server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: NL_speednode_0017
   port: 9002
   server: 84.17.47.125
@@ -3599,6 +3005,15 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: NL_speednode_0018
+  password: 'null'
+  port: 9002
+  server: 84.17.47.147
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: NL_speednode_0019
   password: None
   port: 9002
@@ -3615,6 +3030,21 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: NL_speednode_0021
+  password: None
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL_speednode_0022
+  port: 9002
+  server: 84.17.47.124
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: NN_speednode_0023
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 443
@@ -3623,664 +3053,562 @@ proxies:
   type: http
   udp: true
   username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: "ProxyPool | \U0001F1E8\U0001F1E6 \u52A0\u62FF\u5927 | CAN"
-  password: 186f91b5-400a-40aa-9c47-d811865a358c
-  port: 443
-  server: im.lovehk.xyz
+- name: RO_speednode_0024
+  password: None
+  port: 9002
+  server: 193.176.84.24
   skip-cert-verify: true
-  sni: im.lovehk.xyz
-  type: anytls
-  udp: true
-- client-fingerprint: firefox
-  name: "\U0001F1E8\U0001F1ED \u745E\u58EB | CHE"
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
-    short-id: 8e80a263986b5eac
-  server: db66aft.ch1.h1clayd.click
-  servername: db66aft.ch1.h1clayd.click
   tls: true
-  type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: fbc9077ac9ef
-  name: "\U0001F1E8\U0001F1ED \u745E\u58EB | CHE 2"
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: KU7TWBmytfGqIiWd2aDB-3O4yvxy0hUevSCy0WKjOkI
-    short-id: f385d1e19e771e35
-  server: 6484e3g.ch3.nodegate.club
-  servername: 6484e3g.ch3.nodegate.club
-  tls: true
-  type: vless
+  type: http
   udp: true
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-- client-fingerprint: chrome
-  name: "\U0001F1E8\U0001F1FE \u585E\u6D66\u8DEF\u65AF | CYP"
-  network: tcp
+- auth: NJpH2C2BFTiRi56XH3yc-OMc
+  name: "\U0001F1E7\U0001F1F7 \u5DF4\u897F | BRA"
+  password: NJpH2C2BFTiRi56XH3yc-OMc
   port: 443
-  reality-opts:
-    public-key: PELR6pxfhmhxKDgNzqGSF8TmZvlPs4qTzy6kPHcfDxU
-    short-id: e28362d4f89cc20d
-  server: e60764t.pl2.safetunn.shop
-  servername: e60764t.pl2.safetunn.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-- client-fingerprint: firefox
+  server: starlink-br.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: a2iewLmdr9DyvEkdvTFpPNBP
+  name: "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u5927 | CAN 2"
+  password: a2iewLmdr9DyvEkdvTFpPNBP
+  port: 443
+  server: starlink-ca.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: 224KGDpajJ8B4SYqxtC-lfh2
+  name: "\U0001F1E8\U0001F1F1 \u667A\u5229 | CHL"
+  password: 224KGDpajJ8B4SYqxtC-lfh2
+  port: 443
+  server: starlink-cl.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: xtEhO9PxYujukjjVhHgsPhc7
+  name: "\U0001F1E8\U0001F1F4 \u54E5\u4F26\u6BD4\u4E9A | COL"
+  password: xtEhO9PxYujukjjVhHgsPhc7
+  port: 443
+  server: starlink-co.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: a2iewLmdr9DyvEkdvTFpPNBP
   name: "\U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU"
-  network: tcp
+  password: a2iewLmdr9DyvEkdvTFpPNBP
   port: 443
-  reality-opts:
-    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
-    short-id: 755b0495328ac861
-  server: 196.196.148.229
-  servername: c3c488t.de27.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- auth: 96c05d38-f509-4968-8970-4a11918983ec
-  name: "\U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU 2"
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: 443
-  server: 48.102.142.245
+  server: starlink-de2.251313.xyz
   skip-cert-verify: true
-  sni: fi-reserv.alderfield.apruxdomain.xyz
+  sni: www.cloudflare.com
   type: hysteria2
-- cipher: 2022-blake3-chacha20-poly1305
-  name: "\U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU 3"
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: "ProxyPool | \U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU 2"
+  password: 2tGvJsF7BayQpvr071fYtIYo
   port: 443
-  server: 47.254.143.169
-  type: ss
+  server: starlink-de1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
   udp: true
-- encryption: mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g
-  http-opts:
-    headers:
-      Host:
-      - render.com
-    method: GET
-    path:
-    - /
-  name: "\U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU 4"
-  network: http
-  port: 22
-  server: dev.rivenbrook.com
-  tls: false
-  type: vless
-  udp: true
-  uuid: 040080b0-dbf1-00ff-861f-9f7a794e1976
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: "\U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU 6"
-  network: tcp
+- auth: QUQ2FS7Cc-6JvEu8jaCaxJKe
+  name: "ProxyPool | \U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU 3"
+  password: QUQ2FS7Cc-6JvEu8jaCaxJKe
   port: 443
-  reality-opts:
-    public-key: uWAyI2dQWyd0LuFqLKQk-odbuWTrsgKyf641WWd9tBc
-    short-id: c161c7fe4fbaa196
-  server: e8024et.de34.nodegate.club
-  servername: e8024et.de34.nodegate.club
-  tls: true
-  type: vless
-  udp: true
-  uuid: bce0bca0-e75a-466c-b660-911a0f656586
-- client-fingerprint: firefox
-  name: "\U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU 7"
-  network: xhttp
-  port: 443
-  server: m1.trialkade.ir
-  servername: cdn.akamai.steamstatic.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 85102762-1caa-4e90-9fee-60f0bc494cdc
-  xhttp-opts:
-    host: fceoztqmvzz.global.ssl.fastly.net
-    mode: auto
-    path: /
-    x-padding-bytes: 100-1000
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: "\U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU 8"
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
-    short-id: 7a0120ca0e48b68d
-  server: ger10.starmy.store
-  servername: ger10.starmy.store
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 7b9452553f64
-  name: "\U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU 9"
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-    short-id: 54a479e84023e8c0
-  server: c2a3fcg.de27.hopnode.icu
-  servername: c2a3fcg.de27.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- client-fingerprint: chrome
-  name: "\U0001F1EA\U0001F1F8 \u897F\u73ED\u7259 | ESP"
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
-    short-id: 81aa48dc17a132ee
-  server: 196.242.3.9
-  servername: c12d96t.es7.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: "\U0001F1EA\U0001F1F8 \u897F\u73ED\u7259 | ESP 2"
-  network: tcp
-  port: 31001
-  reality-opts:
-    public-key: 2gPjlDKHzQ8r5bfg_m7ekyEOfyh16WxD21-1GZYISXc
-    short-id: 5bc6cbb663c9561d
-  server: 13.143.137.15
-  servername: a7e9803d2255.j.cloudfront.hls.ttvnw.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
+  server: starlink-de2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: a2iewLmdr9DyvEkdvTFpPNBP
   name: "\U0001F1EB\U0001F1F7 \u6CD5\u56FD | FRA"
-  network: ws
+  password: a2iewLmdr9DyvEkdvTFpPNBP
   port: 443
-  server: 108.158.198.2
-  servername: dkfsoyk9ju2as.cloudfront.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
-  ws-opts:
-    headers:
-      Host: dkfsoyk9ju2as.cloudfront.net
-    path: /
-- name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F | HKG"
-  password: 0324fbc29561
-  port: 443
-  server: 5641sdds.df6h451rh.xin
+  server: starlink-fr2.251313.xyz
   skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F | HKG 2"
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
-    short-id: d78318845237d9a9
-  server: 8.210.92.38
-  servername: www.ebay.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: "\U0001F1EE\U0001F1F1 \u4EE5\u8272\u5217 | ISR"
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: _PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ
-    short-id: f29a40c384d08fe7
-  server: 196.242.10.64
-  servername: 805c0et.il1.safetunn.shop
-  tls: true
-  type: vless
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-- cipher: aes-256-gcm
-  name: "\U0001F1EE\U0001F1F9 \u610F\u5927\u5229 | ITA"
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.36
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: "\U0001F1EE\U0001F1F9 \u610F\u5927\u5229 | ITA 3"
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.81
-  type: ss
-  udp: true
-- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
-  name: "\U0001F1F0\U0001F1F7 \u97E9\u56FD | KOR"
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 54.180.227.175
-  skip-cert-verify: true
-  sni: www.bing.com
+  sni: www.cloudflare.com
   type: hysteria2
-- name: "\U0001F1F1\U0001F1F0 LK_52"
-  network: ws
-  port: 8080
-  server: 104.16.148.244
-  tls: false
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  ws-opts:
-    headers:
-      Host: free.nadun.store
-    path: /
-- name: "ProxyPool | \U0001F1F2\U0001F1FE \u9A6C\u6765\u897F\u4E9A | MYS"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+- name: "\U0001F1EB\U0001F1F7 \u6CD5\u56FD | FRA 2"
+  password: IhxAvkqJjKQvKDeV3VRlGOwd
   port: 443
-  server: 43.174.195.1
+  server: starlink-fr1.251313.xyz
   skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
+  sni: www.cloudflare.com
   type: trojan
   udp: true
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
-- name: "ProxyPool | \U0001F1F2\U0001F1FE \u9A6C\u6765\u897F\u4E9A | MYS 3"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+- auth: CG-LPMl3zidAEVb2mib0SPkW
+  name: "ProxyPool | \U0001F1EC\U0001F1E7 \u82F1\u56FD | GBR"
+  password: CG-LPMl3zidAEVb2mib0SPkW
   port: 443
-  server: 213.239.156.175
+  server: starlink-uk.251313.xyz
   skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: H0HtGAr01NqMADjEdV3NZg0k
+  name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F | HKG"
+  password: H0HtGAr01NqMADjEdV3NZg0k
+  port: 443
+  server: starlink-hk2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: CG-LPMl3zidAEVb2mib0SPkW
+  name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F | HKG 2"
+  password: CG-LPMl3zidAEVb2mib0SPkW
+  port: 443
+  server: starlink-hk3.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: eoVTZqnEizU6AT5poBZD2DHI
+  name: "ProxyPool | \U0001F1ED\U0001F1F0 \u9999\u6E2F | HKG 3"
+  password: eoVTZqnEizU6AT5poBZD2DHI
+  port: 443
+  server: starlink-hk4.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: fozIZtH5Plx3_baKO2REFvHq
+  name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F | HKG 4"
+  password: fozIZtH5Plx3_baKO2REFvHq
+  port: 443
+  server: starlink-hk2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: a2iewLmdr9DyvEkdvTFpPNBP
+  name: "\U0001F1EE\U0001F1F3 \u5370\u5EA6 | IND"
+  password: a2iewLmdr9DyvEkdvTFpPNBP
+  port: 443
+  server: starlink-in2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: G56238Q0EQESm3j5LFzql2DR
+  name: "\U0001F1EE\U0001F1F3 \u5370\u5EA6 | IND 2"
+  password: G56238Q0EQESm3j5LFzql2DR
+  port: 443
+  server: starlink-in1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: d91XKJU2awhSJj-b67lPDD5I
+  name: "\U0001F1EE\U0001F1F3 \u5370\u5EA6 | IND 3"
+  password: d91XKJU2awhSJj-b67lPDD5I
+  port: 443
+  server: starlink-in2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: CG-LPMl3zidAEVb2mib0SPkW
+  name: "\U0001F1EE\U0001F1F9 \u610F\u5927\u5229 | ITA"
+  password: CG-LPMl3zidAEVb2mib0SPkW
+  port: 443
+  server: starlink-it1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: MxVP5vREzh_ugO-cdR8F7udW
+  name: "\U0001F1EE\U0001F1F9 \u610F\u5927\u5229 | ITA 2"
+  password: MxVP5vREzh_ugO-cdR8F7udW
+  port: 443
+  server: starlink-it2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- name: "\U0001F1EE\U0001F1F9 \u610F\u5927\u5229 | ITA 4"
+  password: eBYW7IVJq8xjvu-e5uajfe3w
+  port: 443
+  server: starlink-it1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
   type: trojan
   udp: true
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
-- name: "ProxyPool | \U0001F1F2\U0001F1FE \u9A6C\u6765\u897F\u4E9A | MYS 5"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+- auth: NJpH2C2BFTiRi56XH3yc-OMc
+  name: "\U0001F1EF\U0001F1F5 \u65E5\u672C | JPN"
+  password: NJpH2C2BFTiRi56XH3yc-OMc
   port: 443
-  server: 44.240.99.186
+  server: starlink-jp3.1card.cc
   skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: y_iguPbmt1aEvbZFSjVbv17k
+  name: "\U0001F1EF\U0001F1F5 \u65E5\u672C | JPN 2"
+  password: y_iguPbmt1aEvbZFSjVbv17k
+  port: 443
+  server: starlink-jp2.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- name: "\U0001F1EF\U0001F1F5 \u65E5\u672C | JPN 3"
+  password: xtEhO9PxYujukjjVhHgsPhc7
+  port: 443
+  server: starlink-jp2.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
   type: trojan
   udp: true
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
-- name: "\U0001F1F2\U0001F1FE \u9A6C\u6765\u897F\u4E9A | MYS 6"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+- name: "\U0001F1EF\U0001F1F5 \u65E5\u672C | JPN 4"
+  password: NJpH2C2BFTiRi56XH3yc-OMc
   port: 443
-  server: 104.156.154.202
+  server: starlink-jp6.1card.cc
   skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
+  sni: www.cloudflare.com
   type: trojan
   udp: true
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: "\U0001F1F3\U0001F1F1 \u8377\u5170 | NLD 2"
-  network: tcp
-  port: 12349
-  reality-opts:
-    public-key: mt7XdGPn1lYjNFEgI70w2ojlqYtCUuBiPchraqmeh3s
-    short-id: c9f29eea
-  server: dsafdsdfg.whitenw.net
-  servername: ligastavok.ru
-  tls: true
-  type: vless
+- name: "\U0001F1EF\U0001F1F5 \u65E5\u672C | JPN 5"
+  password: H0HtGAr01NqMADjEdV3NZg0k
+  port: 443
+  server: starlink-jp7.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
   udp: true
-  uuid: de587e69-c294-4c6f-b529-0f40607b8838
+- name: "\U0001F1EF\U0001F1F5 \u65E5\u672C | JPN 6"
+  password: G56238Q0EQESm3j5LFzql2DR
+  port: 443
+  server: starlink-jp6.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: "\U0001F1EF\U0001F1F5 \u65E5\u672C | JPN 7"
+  password: OcxQQbblgRmqwNzMVxFhGs7Q
+  port: 443
+  server: starlink-jp7.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: "\U0001F1F0\U0001F1F7 \u97E9\u56FD | KOR"
+  password: xtEhO9PxYujukjjVhHgsPhc7
+  port: 443
+  server: starlink-kr2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
 - client-fingerprint: chrome
-  name: "\U0001F1F3\U0001F1F1 \u8377\u5170 | NLD 3"
-  network: xhttp
+  name: "\U0001F1F0\U0001F1F7 \u97E9\u56FD | KOR 2"
+  network: ws
   port: 443
-  reality-opts:
-    public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw
-    short-id: 7b2b1a14a6e0630d
-  server: 13.141.36.136
-  servername: fc82dfx.nl8.h1clayd.click
+  server: 131.186.16.166
+  servername: 6t.us.ci
   tls: true
   type: vless
   udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  xhttp-opts:
-    host: fc82dfx.nl8.h1clayd.click
-    mode: auto
-    path: /0616f2d729aa
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: grpc
-  name: "\U0001F1F5\U0001F1F1 \u6CE2\u5170 | POL"
-  network: grpc
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+  ws-opts:
+    headers:
+      Host: 6t.us.ci
+    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
+- name: "\U0001F1F0\U0001F1F7 \u97E9\u56FD | KOR 3"
+  password: ya-5J_WiHKymL-bowVHNsEvs
   port: 443
-  server: 194.55.239.121
-  servername: it.amplik.net
-  tls: true
-  type: vless
+  server: starlink-kr1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
   udp: true
-  uuid: 702d73b6-db80-436b-bd7f-69c820b24089
-- client-fingerprint: firefox
-  name: "\U0001F1F7\U0001F1FA \u4FC4\u7F57\u65AF | RUS"
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
-    short-id: 11fabcaec9235f38
-  server: 95.81.123.150
-  servername: make-academy.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3f053e97-3329-459c-bf20-d8c74ca7d03a
+- auth: Mk6sj10DZqYyrZOLFJhXucSV
+  name: "\U0001F1F2\U0001F1E6 MA_517"
+  password: Mk6sj10DZqYyrZOLFJhXucSV
+  port: 443
+  server: starlink-ma.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: jdKAsg6qEbypIQ7JZv6QAGXZ
+  name: "\U0001F1F2\U0001F1E6 MA_519"
+  password: jdKAsg6qEbypIQ7JZv6QAGXZ
+  port: 443
+  server: starlink-ma.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: CG-LPMl3zidAEVb2mib0SPkW
+  name: "\U0001F1F2\U0001F1E6 MA_521"
+  password: CG-LPMl3zidAEVb2mib0SPkW
+  port: 443
+  server: starlink-ma.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: a2iewLmdr9DyvEkdvTFpPNBP
+  name: "\U0001F1F3\U0001F1F1 \u8377\u5170 | NLD"
+  password: a2iewLmdr9DyvEkdvTFpPNBP
+  port: 443
+  server: starlink-nl.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: d91XKJU2awhSJj-b67lPDD5I
+  name: "\U0001F1F8\U0001F1E6 SA_569"
+  password: d91XKJU2awhSJj-b67lPDD5I
+  port: 443
+  server: starlink-sa.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: "\U0001F1F8\U0001F1EA \u745E\u5178 | SWE"
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  server: 94.185.83.38
-  servername: key-master-saver.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
-- client-fingerprint: firefox
-  name: "\U0001F1F8\U0001F1EA \u745E\u5178 | SWE 2"
-  network: xhttp
-  port: 443
-  reality-opts:
-    public-key: oiey7eCpp5k4UB5uW4oPhT48SCmi2Fe615DDYrxe1DQ
-    short-id: 8c2e0bea91576b8a
-  server: 74bd2fx.se5.hopnode.icu
-  servername: 74bd2fx.se5.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  xhttp-opts:
-    host: 74bd2fx.se5.hopnode.icu
-    mode: auto
-    path: /4976cd8bf3f6
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
   name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761 | SGP"
-  network: tcp
+  network: ws
   port: 443
-  reality-opts:
-    public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
-    short-id: 819a87bf1651bf44
-  server: 54.151.220.41
-  servername: trdopscenter.sg
+  server: 168.107.90.208
+  servername: 8t.de5.net
   tls: true
   type: vless
   udp: true
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-- name: "ProxyPool | \U0001F1F9\U0001F1FC \U0001F1E8\U0001F1F3 \u53F0\u6E7E | TWN\
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
+  ws-opts:
+    headers:
+      Host: 8t.de5.net
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
+- client-fingerprint: chrome
+  name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761 | SGP 2"
+  network: ws
+  port: 443
+  server: 165.22.99.110
+  servername: 6t.us.ci
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+  ws-opts:
+    headers:
+      Host: 6t.us.ci
+    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
+- auth: QUQ2FS7Cc-6JvEu8jaCaxJKe
+  name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761 | SGP 3"
+  password: QUQ2FS7Cc-6JvEu8jaCaxJKe
+  port: 443
+  server: starlink-sg8.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: n1COk2K1Imo1pf3rIGqxPl7R
+  name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761 | SGP 4"
+  password: n1COk2K1Imo1pf3rIGqxPl7R
+  port: 443
+  server: starlink-sg6.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- client-fingerprint: chrome
+  name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761 | SGP 5"
+  network: ws
+  port: 443
+  server: 165.22.102.89
+  servername: 8t.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
+  ws-opts:
+    headers:
+      Host: 8t.de5.net
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
+- auth: MxVP5vREzh_ugO-cdR8F7udW
+  name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761 | SGP 6"
+  password: MxVP5vREzh_ugO-cdR8F7udW
+  port: 443
+  server: starlink-sg8.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- client-fingerprint: chrome
+  name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761 | SGP 7"
+  network: ws
+  port: 443
+  server: 146.190.97.53
+  servername: 6t.us.ci
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+  ws-opts:
+    headers:
+      Host: 6t.us.ci
+    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
+- client-fingerprint: chrome
+  name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761 | SGP 8"
+  network: ws
+  port: 443
+  server: 157.230.44.151
+  servername: 6t.us.ci
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+  ws-opts:
+    headers:
+      Host: 6t.us.ci
+    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
+- auth: Mk6sj10DZqYyrZOLFJhXucSV
+  name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761 | SGP 9"
+  password: Mk6sj10DZqYyrZOLFJhXucSV
+  port: 443
+  server: starlink-sg2.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761 | SGP 10"
+  password: 224KGDpajJ8B4SYqxtC-lfh2
+  port: 14443
+  server: starlink-sg1.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- auth: eoVTZqnEizU6AT5poBZD2DHI
+  name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761 | SGP 11"
+  password: eoVTZqnEizU6AT5poBZD2DHI
+  port: 443
+  server: starlink-sg7.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: jdKAsg6qEbypIQ7JZv6QAGXZ
+  name: "ProxyPool | \U0001F1F9\U0001F1FC \U0001F1E8\U0001F1F3 \u53F0\u6E7E | TWN"
+  password: jdKAsg6qEbypIQ7JZv6QAGXZ
+  port: 15710
+  server: starlink-tw4.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: eBYW7IVJq8xjvu-e5uajfe3w
+  name: "ProxyPool | \U0001F1F9\U0001F1FC \U0001F1E8\U0001F1F3 \u53F0\u6E7E | TWN\
     \ 2"
-  password: 2902c46c8493
-  port: 443
-  server: rtifgjdr.df6h451rh.xin
+  password: eBYW7IVJq8xjvu-e5uajfe3w
+  port: 15710
+  server: starlink-tw4.251313.xyz
   skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-- name: "ProxyPool | \U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 44tgt5.cloudflare.182682.xyz
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: "ProxyPool | \U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 2"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 167.233.92.34
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- client-fingerprint: qq
-  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 3"
-  network: xhttp
-  port: 443
-  reality-opts:
-    public-key: LsaTohbE6CqCH9UbYKwIybVXG3E5Wgz_X9czqas2LAI
-    short-id: 9acff4d98e2fbcc6
-  server: 196.196.149.34
-  servername: 35295cx.us8.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  xhttp-opts:
-    host: 35295cx.us8.h1clayd.click
-    mode: auto
-    path: /1812842934d4
-- client-fingerprint: firefox
-  name: "ProxyPool | \U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 4"
-  network: xhttp
-  port: 443
-  reality-opts:
-    public-key: MZ4gU15YKDBw7SFEdhkuyBuG4I6J_EM6Mcbb0o-mbUA
-    short-id: 0b503d1293abba47
-  server: 3f36efx.us3.nodegate.club
-  servername: 3f36efx.us3.nodegate.club
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  xhttp-opts:
-    host: 3f36efx.us3.nodegate.club
-    mode: auto
-    path: /7fb870625004
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 5"
-  network: xhttp
-  port: 443
-  server: ssssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc
-  servername: ssssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: d2f2639b-ff62-4553-abce-d75e231b300c
-  xhttp-opts:
-    host: ssssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc
-    mode: auto
-    path: /wL6e7TsmFZmCYG2U
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 6"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 5.223.51.84
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
+  sni: www.cloudflare.com
+  type: hysteria2
 - client-fingerprint: chrome
-  name: "ProxyPool | \U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 7"
-  network: tcp
-  port: 443
-  server: 199.102.217.41
-  servername: www.microsoft.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: eafa9bd1-1cad-4815-9cdf-6a44b30f18d6
-- name: "ProxyPool | \U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 9"
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA"
   network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 89.22.233.52
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- client-fingerprint: chrome
-  name: "ProxyPool | \U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 10"
-  network: ws
-  port: 443
-  server: cdn2.plumstatic.com
-  servername: cdn2.plumstatic.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
-  ws-opts:
-    headers:
-      Host: cdn2.plumstatic.com
-    path: /ws
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: "ProxyPool | \U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 11"
-  network: xhttp
-  port: 443
-  server: ooooo.000-3.kdns.fr
-  servername: ooooo.000-3.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-  xhttp-opts:
-    host: ooooo.000-3.kdns.fr
-    mode: auto
-    path: /1GW9HhXbMLBqRcqr4PeJdwP0bZt
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: "ProxyPool | \U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 12"
-  network: xhttp
-  port: 443
-  server: ooo.000-3.kdns.fr
-  servername: ooo.000-3.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-  xhttp-opts:
-    host: ooo.000-3.kdns.fr
-    mode: auto
-    path: /QXmGxE0L5EiNTZSLayF79ecS
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: "ProxyPool | \U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 13"
-  network: ws
-  port: 2083
-  server: 104.21.87.20
-  servername: cdn.crackerbinam.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 47525ee4-b128-444a-bcc6-95917b5e2053
-  ws-opts:
-    headers:
-      Host: cdn.crackerbinam.org
-    path: /connect-a7b2
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 14"
-  network: xhttp
-  port: 443
-  server: 104.21.62.185
-  servername: bb.1111-08.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
-  xhttp-opts:
-    host: bb.1111-08.ccwu.cc
-    mode: auto
-    path: /NgInAz8EvgxBHueA9ne8tqLzLX
-- name: "ProxyPool | \U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 15"
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 8443
-  server: 37.203.209.18
+  server: 64.225.121.21
+  servername: 6t.us.ci
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+  ws-opts:
+    headers:
+      Host: 6t.us.ci
+    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
+- auth: QUQ2FS7Cc-6JvEu8jaCaxJKe
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 2"
+  password: QUQ2FS7Cc-6JvEu8jaCaxJKe
+  port: 443
+  server: starlink-us9.6send.com
   skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: Mk6sj10DZqYyrZOLFJhXucSV
+  name: "ProxyPool | \U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 3"
+  password: Mk6sj10DZqYyrZOLFJhXucSV
+  port: 443
+  server: starlink-us6.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 4"
+  password: eoVTZqnEizU6AT5poBZD2DHI
+  port: 443
+  server: starlink-us8.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
   type: trojan
   udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
 - client-fingerprint: chrome
-  name: "\U0001F1FB\U0001F1F3 \u8D8A\u5357 | VNM"
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 5"
   network: ws
   port: 443
-  server: xray-c02-3pkt1e.cranl.net
-  servername: xray-c02-3pkt1e.cranl.net
+  server: 66.42.103.118
+  servername: 8t.de5.net
   tls: true
   type: vless
   udp: true
-  uuid: 7c2e9f41-a6d8-4b3e-8f5c-2d19e6a4b370
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
   ws-opts:
     headers:
-      Host: xray-c02-3pkt1e.cranl.net
-    path: /vless
+      Host: 8t.de5.net
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
+- auth: IhxAvkqJjKQvKDeV3VRlGOwd
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 6"
+  password: IhxAvkqJjKQvKDeV3VRlGOwd
+  port: 443
+  server: starlink-us8.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: QUQ2FS7Cc-6JvEu8jaCaxJKe
+  name: "ProxyPool | \U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 7"
+  password: QUQ2FS7Cc-6JvEu8jaCaxJKe
+  port: 443
+  server: starlink-us8.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- name: "ProxyPool | \U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 8"
+  password: MxVP5vREzh_ugO-cdR8F7udW
+  port: 443
+  server: starlink-us2.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- auth: d91XKJU2awhSJj-b67lPDD5I
+  name: "ProxyPool | \U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 9"
+  password: d91XKJU2awhSJj-b67lPDD5I
+  port: 443
+  server: starlink-us7.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
 - client-fingerprint: chrome
-  name: "\U0001F1FB\U0001F1F3 \u8D8A\u5357 | VNM 2"
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 10"
   network: ws
   port: 443
-  server: xray-bzvhnc.cranl.net
-  servername: xray-bzvhnc.cranl.net
+  server: 203.88.123.113
+  servername: 8t.de5.net
   tls: true
   type: vless
   udp: true
-  uuid: 3f7a9c1e-5b2d-4e8a-9f3c-6d4b8a1e2f07
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
   ws-opts:
     headers:
-      Host: xray-bzvhnc.cranl.net
-    path: /vless
+      Host: 8t.de5.net
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
+- name: "ProxyPool | \U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 11"
+  password: IhxAvkqJjKQvKDeV3VRlGOwd
+  port: 443
+  server: starlink-us2.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- auth: QUQ2FS7Cc-6JvEu8jaCaxJKe
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 12"
+  password: QUQ2FS7Cc-6JvEu8jaCaxJKe
+  port: 443
+  server: starlink-us3.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- name: "ProxyPool | \U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 13"
+  password: IhxAvkqJjKQvKDeV3VRlGOwd
+  port: 443
+  server: starlink-us5.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- auth: xtEhO9PxYujukjjVhHgsPhc7
+  name: "\U0001F1FF\U0001F1E6 \u5357\u975E | ZAF"
+  password: xtEhO9PxYujukjjVhHgsPhc7
+  port: 443
+  server: starlink-za.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
