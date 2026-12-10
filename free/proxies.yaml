@@ -2587,124 +2587,34 @@ proxies:
   tls: true
   type: http
   udp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: "\U0001F1E7\U0001F1FE BY_14"
-  network: tcp
-  packet-encoding: xudp
-  port: 443
-  reality-opts:
-    public-key: jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8
-    short-id: 9169314a19131b2f
-  server: 144.31.131.7
-  servername: by1.nfnpx.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: "\U0001F1E7\U0001F1FE BY_15"
-  network: tcp
-  packet-encoding: xudp
-  port: 443
-  reality-opts:
-    public-key: jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8
-    short-id: 9169314a19131b2f
-  server: by1.nfnpx.online
-  servername: by1.nfnpx.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- client-fingerprint: chrome
-  name: "\U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU"
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: kHiXYqKKAc0jEBNFIWDsQQ6KQcERRgXh5sbnVzoGlUs
-    short-id: 6fc40306e98dd78f
-  server: de02.nube.mirrorspeed.com
-  servername: de02.nube.mirrorspeed.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: a0cbcae7-53b0-5972-a140-c896694207c2
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: "\U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU 2"
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 4hvjCaGIMlFeWxMYoAWTNHQOaZkGvGQREOjB3Unn7iE
-    short-id: 29455a3a790acbd0
-  server: mcde.67resserv67.info
-  servername: mcde.67resserv67.info
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92
-- client-fingerprint: chrome
-  name: "\U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU 3"
-  network: ws
-  port: 443
-  server: saas.sin.fan
-  servername: v1n6.11676767.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  ws-opts:
-    headers:
-      Host: v1n6.11676767.xyz
-    path: /documents/document/ad
 - client-fingerprint: qq
   flow: xtls-rprx-vision
-  name: "\U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU 4"
+  name: "\U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU"
   network: tcp
-  port: 443
+  port: 2083
   reality-opts:
-    public-key: K42aHYxM9Lt1Tl4vF-OniHV5pNju-wnB_opA-hVihgs
-    short-id: '1000'
-  server: de.tlsov.pro
-  servername: teamviewer.com
+    public-key: 7hRu7YMiWOLpuGFZlfvkxHzjYWlykKdlWeW6R3fo8RY
+    short-id: e17a4b39c5853660
+  server: dr.lezzatflow.ir
+  servername: tgju.org
   tls: true
   type: vless
   udp: true
-  uuid: 679ffa40-510c-4800-b5fc-1141afa08a25
-- client-fingerprint: chrome
-  name: "\U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU 6"
-  network: tcp
+  uuid: d10ea503-b527-4b00-8636-bdf5d44845af
+- cipher: 2022-blake3-chacha20-poly1305
+  name: "\U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU 2"
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
-  server: static.9.212.245.188.clients.your-server.de
-  servername: static.9.212.245.188.clients.your-server.de
-  tls: true
-  type: vless
+  server: 47.254.148.169
+  type: ss
   udp: true
-  uuid: 02232470-5937-4c7c-afc9-b028fd4f5f2d
-- encryption: mlkem768x25519plus.native.0rtt.xjO5lir0vybEg8T7UJ5rwJJygMeRcfDAqC9Pp3C0WCg
-  name: "\U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU 7"
-  network: tcp
-  port: 48544
-  server: 91.98.97.161
-  tls: false
-  type: vless
-  udp: true
-  uuid: edc2eab1-0fd6-4d8c-948e-37a4348ee2e4
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: "\U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU 8"
-  network: tcp
+- cipher: 2022-blake3-chacha20-poly1305
+  name: "\U0001F1E9\U0001F1EA \u5FB7\u56FD | DEU 3"
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
-  reality-opts:
-    public-key: 4hvjCaGIMlFeWxMYoAWTNHQOaZkGvGQREOjB3Unn7iE
-    short-id: 29455a3a790acbd0
-  server: 177.1.187.187
-  servername: mcde.67resserv67.info
-  tls: true
-  type: vless
+  server: 47.254.149.88
+  type: ss
   udp: true
-  uuid: 5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: "\U0001F1E9\U0001F1F0 \u4E39\u9EA6 | DNK"
@@ -2719,6 +2629,31 @@ proxies:
   type: vless
   udp: true
   uuid: 4001213f-540e-42b3-8b70-b812a6ae981f
+- grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: vless
+  name: "\U0001F1EA\U0001F1F8 \u897F\u73ED\u7259 | ESP"
+  network: grpc
+  port: 3090
+  server: 213.182.201.91
+  tls: false
+  type: vless
+  udp: true
+  uuid: a0f9fb3c-4210-4f0f-93e1-e18d1af5c9c7
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: "\U0001F1EC\U0001F1E7 \u82F1\u56FD | GBR"
+  network: tcp
+  port: 48606
+  reality-opts:
+    public-key: 7zJHKYqVaw2u6BYRA3E4zXJy4bn2uAhD7XeaWvOgiT0
+    short-id: e5b53356316d2a93
+  server: crgwntjqdnlmyxnlggbrdnlm.jiedddym.com
+  servername: fastcdn.hoyoverse.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b59b6535-5309-4646-b2ee-b57ed5519c56
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: "ProxyPool | \U0001F1ED\U0001F1F0 \u9999\u6E2F | HKG"
@@ -2733,96 +2668,16 @@ proxies:
   type: vless
   udp: true
   uuid: 8b17beac-b143-447d-aa68-14cbb121a602
-- alpn:
-  - h3
-  congestion-controller: bbr
-  disable-sni: false
-  name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F | HKG 2"
-  password: f02ee2b4-d760-11ec-bd7c-f23c913c8d2b
-  port: 443
-  reduce-rtt: false
-  request-timeout: 0
-  server: 46b61821-tki800-tlwmty-1gevg.pccw3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 46b61821-tki800-tlwmty-1gevg.pccw3.hyhuawei.com
-  type: tuic
-  udp-relay-mode: native
-  uuid: f02ee2b4-d760-11ec-bd7c-f23c913c8d2b
-- name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F | HKG 3"
-  password: 0324fbc29561
-  port: 443
-  server: 5641sdds.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-  udp: true
-- client-fingerprint: chrome
-  name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F | HKG 4"
-  network: ws
-  packet-encoding: xudp
-  port: 8443
-  server: 103.252.119.122
-  servername: senflarelink-node-nwz76h.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-nwz76h.pages.dev
-    path: /
-- cipher: aes-256-gcm
-  name: "\U0001F1EE\U0001F1F9 \u610F\u5927\u5229 | ITA"
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.27
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: "\U0001F1EE\U0001F1F9 \u610F\u5927\u5229 | ITA 2"
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.45
-  type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: "\U0001F1EE\U0001F1F9 \u610F\u5927\u5229 | ITA 3"
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.72
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: "\U0001F1EE\U0001F1F9 \u610F\u5927\u5229 | ITA 4"
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.63
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: "\U0001F1EE\U0001F1F9 \u610F\u5927\u5229 | ITA 6"
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.54
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: "\U0001F1EF\U0001F1F5 \u65E5\u672C | JPN"
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
-    short-id: 664f6c2dcbea3b3d
-  server: 104.192.82.19
-  servername: www.17173.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
 - client-fingerprint: ios
   flow: xtls-rprx-vision
-  name: "\U0001F1EF\U0001F1F5 \u65E5\u672C | JPN 2"
+  name: "\U0001F1EF\U0001F1F5 \u65E5\u672C | JPN"
   network: tcp
   port: 54321
   reality-opts:
@@ -2834,250 +2689,84 @@ proxies:
   type: vless
   udp: true
   uuid: 5156b999-b946-4d6f-a17f-91df2d1101dc
-- alterId: 1
-  cipher: auto
-  name: "\U0001F1EF\U0001F1F5 \u65E5\u672C | JPN 3"
-  port: 28785
-  server: 7eha643-g03.jp06-jz-vm0.entry.fr0528.art
+- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
+  name: "\U0001F1F0\U0001F1F7 \u97E9\u56FD | KOR"
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 54.180.202.251
   skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 6fca235b-21ff-31c4-a7af-c97ccefcd79f
-- alterId: 1
-  cipher: auto
-  name: "\U0001F1EF\U0001F1F5 \u65E5\u672C | JPN 4"
-  port: 446
-  server: nmhalp3-g03.jp04-1d-vm0.entry.fr0528.art
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 6fca235b-21ff-31c4-a7af-c97ccefcd79f
+  sni: www.bing.com
+  type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: "\U0001F1EF\U0001F1F5 \u65E5\u672C | JPN 5"
+  name: "\U0001F1F3\U0001F1F1 \u8377\u5170 | NLD"
   network: tcp
-  port: 443
-  reality-opts:
-    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
-    short-id: 8cba9f8699227340
-  server: 107.148.2.28
-  servername: www.17173.com
+  port: 8443
+  server: 196.240.125.237
+  servername: api-v1-6b18bb8f.sirius.com.de
   tls: true
   type: vless
   udp: true
-  uuid: 0e98feda-5a23-4b0f-b460-43237ac2e611
-- alterId: 1
-  cipher: auto
-  name: "\U0001F1EF\U0001F1F5 \u65E5\u672C | JPN 6"
-  port: 21583
-  server: sthgj43-g03.jp01-nn-vm0.entry.fr0528.art
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 6fca235b-21ff-31c4-a7af-c97ccefcd79f
-- alterId: 1
-  cipher: auto
-  name: "\U0001F1EF\U0001F1F5 \u65E5\u672C | JPN 7"
-  port: 11775
-  server: newaj43-g03.jp02-e3-vm0.entry.fr0528.art
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 6fca235b-21ff-31c4-a7af-c97ccefcd79f
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: UserService
-  name: "\U0001F1F1\U0001F1F9 \u7ACB\u9676\u5B9B | LTU"
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs
-    short-id: 595704f74eb6
-  server: lt.happy-cozy.com
-  servername: ufw.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: aeb891b8-defc-4148-5355-b078eefc9a58
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  name: "\U0001F1F1\U0001F1FB \u62C9\u8131\u7EF4\u4E9A | LVA"
+  uuid: 6b79c862-21da-4a27-aba4-40a08d4a5464
+- client-fingerprint: chrome
+  name: "\U0001F1F3\U0001F1F1 \u8377\u5170 | NLD 2"
   network: xhttp
   port: 443
-  server: 196.240.5.25
-  servername: 96c7d0b7.ferrin.uk
+  server: ru-nltw1.wemakecode.ru
+  servername: ru-nltw1.wemakecode.ru
   tls: true
   type: vless
   udp: true
-  uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
   xhttp-opts:
-    path: /lv
-- name: "\U0001F1F3\U0001F1F1 \u8377\u5170 | NLD 2"
-  network: ws
-  port: 2095
-  server: 104.16.7.70
-  servername: render.com
-  tls: false
-  type: vless
-  udp: true
-  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
-  ws-opts:
-    headers:
-      Host: xn--alspeedtest.net.onlinewebsite24.ir
-    path: /
-    v2ray-http-upgrade: true
-- client-fingerprint: chrome
+    host: ru-nltw1.wemakecode.ru
+    mode: auto
+    path: /api/v2/nl-xhttp/
+- alpn:
+  - h2
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: "\U0001F1F3\U0001F1F1 \u8377\u5170 | NLD 3"
   network: tcp
   port: 8443
-  server: nl.alpheratzz.org
-  servername: api-v2-6b128932.vmagnum.win
+  server: 196.240.125.236
+  servername: api-v1-6b182f95.sirius.com.de
   tls: true
   type: vless
   udp: true
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
-- client-fingerprint: firefox
+  uuid: 4a677799-92e2-41bf-88be-b84edfe2820a
+- alpn:
+  - h2
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: "\U0001F1F3\U0001F1F1 \u8377\u5170 | NLD 4"
   network: tcp
-  port: 443
-  reality-opts:
-    public-key: s1HUBtW22mv9bQUB8zY-5IivrPcYnwBXk3tAOus0vxo
-    short-id: c6d4905edf82fff7
-  server: 89.105.195.78
-  servername: 8.8.8.8
+  port: 8443
+  server: 196.240.125.29
+  servername: api-v1-6b18d7ee.sirius.com.de
   tls: true
   type: vless
   udp: true
-  uuid: 89945c49-c142-46e3-afd4-0e8507ffdfab
-- name: "\U0001F1F3\U0001F1F1 \u8377\u5170 | NLD 5"
-  network: ws
-  port: 2095
-  server: 104.16.6.70
-  servername: render.com
-  tls: false
-  type: vless
-  udp: true
-  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
-  ws-opts:
-    headers:
-      Host: xn--alspeedtest.net.onlinewebsite24.ir
-    path: /
-    v2ray-http-upgrade: true
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: api
-  name: "\U0001F1F3\U0001F1F1 \u8377\u5170 | NLD 6"
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: g3fuagsKfzDx9Y6DE5MOJgGBUKHgw-2dKt4H6l1adSM
-    short-id: 692e043e7788
-  server: qvk5au-nl.happy-cozy.com
-  servername: ufw.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: aeb891b8-defc-4148-5355-b078eefc9a58
-- client-fingerprint: chrome
-  http-opts:
-    headers:
-      Host:
-      - www.cloudflare.com
-    method: GET
-    path:
-    - /
-  name: "\U0001F1F3\U0001F1F1 \u8377\u5170 | NLD 7"
-  network: http
-  port: 49448
-  reality-opts:
-    public-key: NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY
-    short-id: 896ca4
-  server: foriran.captain-na.com
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0aee6f21-b9cc-47e4-a447-c83d0976d57c
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: "\U0001F1F3\U0001F1F4 \u632A\u5A01 | NOR"
-  network: ws
-  port: 443
-  server: 18.245.62.76
-  servername: d2a1gr4sy2alwn.cloudfront.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 656823aa-f266-4698-b462-1c7d68076d14
-  ws-opts:
-    headers:
-      Host: d2a1gr4sy2alwn.cloudfront.net
-    path: /?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//
-- client-fingerprint: chrome
-  name: "\U0001F1F5\U0001F1F1 \u6CE2\u5170 | POL"
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-    short-id: 1463e3da6fb051f8
-  server: 45.92.143.22
-  servername: 95e489t.pl17.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: 6e9bf2c2-2531-4ac1-9cc3-d181b7f57008
 - alpn:
   - h2
-  - http/1.1
   client-fingerprint: chrome
   name: "\U0001F1F7\U0001F1FA \u4FC4\u7F57\u65AF | RUS"
-  network: tcp
+  network: xhttp
   port: 443
-  server: 81.177.219.9
-  servername: qospnctxoflmacqsro.fcloudservices.site
+  server: ru1.meowcat.me
+  servername: ru1.meowcat.me
   tls: true
   type: vless
   udp: true
-  uuid: c7cfb9df-6669-0001-b067-a6cebd156aa9
+  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  xhttp-opts:
+    host: ru1.meowcat.me
+    mode: auto
+    path: /3d1dff6cb6b2
 - client-fingerprint: firefox
-  name: "\U0001F1F7\U0001F1FA \u4FC4\u7F57\u65AF | RUS 2"
-  network: ws
-  port: 443
-  server: 178.170.197.156
-  servername: spetsmashlo.online
-  tls: true
-  type: vless
-  uuid: 286f916f-684b-4308-8550-7f53634b6e53
-  ws-opts:
-    headers:
-      Host: spetsmashlo.online
-    path: /media/stream/App9iDhytmdg
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
   name: "\U0001F1F8\U0001F1EA \u745E\u5178 | SWE"
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
-    short-id: a712c20c9ae9fc24
-  server: 212.2.36.103
-  servername: e9cc2et.se-p1.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
-- client-fingerprint: firefox
-  name: "\U0001F1F8\U0001F1EA \u745E\u5178 | SWE 2"
   network: tcp
   port: 443
   reality-opts:
@@ -3089,26 +2778,12 @@ proxies:
   type: vless
   udp: true
   uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: "\U0001F1F8\U0001F1EA \u745E\u5178 | SWE 3"
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU
-    short-id: 227f99523234d6c5
-  server: 212.2.36.103
-  servername: aa4de5t.se-p1.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: ba93203b-4f07-4bd1-a170-6f19d93665bf
 - auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
   fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
   name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761 | SGP"
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: 13.212.6.157
+  server: 54.179.83.132
   skip-cert-verify: true
   sni: www.bing.com
   type: hysteria2
@@ -3120,206 +2795,599 @@ proxies:
   reality-opts:
     public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
     short-id: 819a87bf1651bf44
-  server: 13.212.6.157
-  servername: reportstaging.spanasiacarrier.com
+  server: 54.179.83.132
+  servername: api.axesight.axeinnovation.ai
   tls: true
   type: vless
   udp: true
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-- encryption: mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk
-  http-opts:
-    headers:
-      Host:
-      - play.googleapis.com
-    method: GET
-    path:
-    - /
-  name: "\U0001F1F9\U0001F1F7 \u571F\u8033\u5176 | TUR"
-  network: http
-  port: 8443
-  server: tr.subscriptionservice.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: c297349a-02e0-435e-99e9-d6364cba6afd
-- name: "ProxyPool | \U0001F1F9\U0001F1FC \U0001F1E8\U0001F1F3 \u53F0\u6E7E | TWN\
-    \ 2"
-  password: 0324fbc29561
-  port: 443
-  server: a54ge.df6h451rh.xin
+- name: "ProxyPool | \U0001F1F9\U0001F1FC \U0001F1E8\U0001F1F3 \u53F0\u6E7E | TWN"
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 25476
+  server: ddrr2.tube-cat.com
   skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-- name: "\U0001F1F9\U0001F1FC \U0001F1E8\U0001F1F3 \u53F0\u6E7E | TWN 3"
-  password: 0324fbc29561
-  port: 443
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  type: anytls
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
+  sni: r.KR3.cat.bilibili.com
+  type: trojan
+- alpn:
+  - http/1.1
+  client-fingerprint: android
   name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA"
-  network: tcp
+  network: xhttp
   port: 443
-  reality-opts:
-    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
-    short-id: 757dc37bbfc27a79
-  server: 137.175.6.23
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 2"
-  network: tcp
-  port: 443
-  server: 38.55.158.126
-  servername: www.microsoft.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: cc9cf2b7-f1b8-4c0e-828d-bc27b70d2238
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 3"
-  network: ws
-  port: 443
-  server: 204.12.225.226
-  servername: avgobeat.org
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  ws-opts:
-    headers:
-      Host: avgobeat.org
-    path: /linkvws
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 4"
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: cwao9PnlNhUTd19WxIKAOdAjkaqVJihY0d2WOR8I2WY
-    short-id: cce23a6bce3bc925
-  server: 205.186.112.19
-  servername: www.amazon.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: f1a04d4c-56b3-4f93-a4ec-91a5039a48bd
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 5"
-  network: ws
-  port: 443
-  server: t3.dd-02.ccwu.cc
-  servername: t3.dd-02.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0f82ba4b-3a55-468d-bb89-ec2e25e21699
-  ws-opts:
-    headers:
-      Host: t3.dd-02.ccwu.cc
-    path: /zjfHzHW2tAxBbB
-    v2ray-http-upgrade: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: "ProxyPool | \U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 6"
-  network: ws
-  port: 443
-  server: o0.xxd-6.ccwu.cc
-  servername: o0.xxd-6.ccwu.cc
+  server: y2.xxd-6.ccwu.cc
+  servername: y2.xxd-6.ccwu.cc
   tls: true
   type: vless
   udp: true
   uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
-  ws-opts:
-    headers:
-      Host: o0.xxd-6.ccwu.cc
-    path: /zjfHzHW2tAxBbB
-    v2ray-http-upgrade: true
-- client-fingerprint: edge
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 99f2107b03f8
-  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 10"
-  network: grpc
+  xhttp-opts:
+    host: y2.xxd-6.ccwu.cc
+    mode: auto
+    path: /n62obVJjMAsZQoBeO7w
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 2"
+  network: xhttp
   port: 443
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  server: 153.56.230.6
-  servername: 0592efg.us8.h1clayd.click
+  server: d9.fu-2.ccwu.cc
+  servername: d9.fu-2.ccwu.cc
   tls: true
   type: vless
   udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 11"
-  password: afacef5b14b6e315f63a996d
-  port: 8443
-  server: 72.249.200.68
-  skip-cert-verify: true
-  type: anytls
-  udp: true
-- client-fingerprint: safari
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+  xhttp-opts:
+    host: d9.fu-2.ccwu.cc
+    mode: auto
+    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 12"
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 3"
   network: tcp
   port: 443
   reality-opts:
-    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
-    short-id: ae003b493b7cb759
-  server: 82.148.230.249
-  servername: www.apple.com
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  server: hostelers-vocatives.freevideochats.org
+  servername: worldoftanks.com
   tls: true
   type: vless
   udp: true
-  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 13"
-  network: http
-  port: 52080
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-- client-fingerprint: chrome
-  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 14"
-  network: ws
-  packet-encoding: xudp
+  uuid: fdf5c52a-eee3-4944-8fe6-57f5b6ab413e
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 4"
+  network: xhttp
   port: 443
-  server: 104.17.118.73
-  servername: senflarelink-node-zp5xc3.pages.dev
+  server: h1.w-5.de5.net
+  servername: h1.w-5.de5.net
   tls: true
   type: vless
   udp: true
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+  xhttp-opts:
+    host: h1.w-5.de5.net
+    mode: auto
+    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 5"
+  network: xhttp
+  port: 443
+  server: s0.taiwan-3.ccwu.cc
+  servername: s0.taiwan-3.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0f82ba4b-3a55-468d-bb89-ec2e25e21699
+  xhttp-opts:
+    host: s0.taiwan-3.ccwu.cc
+    mode: auto
+    path: /n62obVJjMAsZQoBeO7w
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "ProxyPool | \U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 6"
+  network: xhttp
+  port: 443
+  server: d7.fu-2.ccwu.cc
+  servername: d7.fu-2.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+  xhttp-opts:
+    host: d7.fu-2.ccwu.cc
+    mode: auto
+    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 7"
+  network: xhttp
+  port: 443
+  server: x7.c0-8.ccwu.cc
+  servername: x7.c0-8.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+  xhttp-opts:
+    host: x7.c0-8.ccwu.cc
+    mode: auto
+    path: /YeG2uPgJMiscgv4o
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 8"
+  network: xhttp
+  port: 443
+  server: s8.fu-2.ccwu.cc
+  servername: s8.fu-2.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+  xhttp-opts:
+    host: s8.fu-2.ccwu.cc
+    mode: auto
+    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 9"
+  network: xhttp
+  port: 443
+  server: s4.fu-2.ccwu.cc
+  servername: s4.fu-2.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+  xhttp-opts:
+    host: s4.fu-2.ccwu.cc
+    mode: auto
+    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 10"
+  network: xhttp
+  port: 443
+  server: s0.fu-2.ccwu.cc
+  servername: s0.fu-2.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+  xhttp-opts:
+    host: s0.fu-2.ccwu.cc
+    mode: auto
+    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 11"
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  server: 176.126.122.121
+  servername: worldoftanks.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: fdf5c52a-eee3-4944-8fe6-57f5b6ab413e
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 12"
+  network: xhttp
+  port: 443
+  server: g2.dd-02.ccwu.cc
+  servername: g2.dd-02.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0f82ba4b-3a55-468d-bb89-ec2e25e21699
+  xhttp-opts:
+    host: g2.dd-02.ccwu.cc
+    mode: auto
+    path: /n62obVJjMAsZQoBeO7w
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 13"
+  network: xhttp
+  port: 443
+  server: y4.xxd-6.ccwu.cc
+  servername: y4.xxd-6.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  xhttp-opts:
+    host: y4.xxd-6.ccwu.cc
+    mode: auto
+    path: /n62obVJjMAsZQoBeO7w
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 14"
+  network: xhttp
+  port: 443
+  server: r0.w-9.de5.net
+  servername: r0.w-9.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: a521e547-0a42-48cd-96df-1d366585e303
+  xhttp-opts:
+    host: r0.w-9.de5.net
+    mode: auto
+    path: /gAyglBvCxiaT3A1higrY1D
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 15"
+  network: xhttp
+  port: 443
+  server: h3.xxd-6.ccwu.cc
+  servername: h3.xxd-6.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  xhttp-opts:
+    host: h3.xxd-6.ccwu.cc
+    mode: auto
+    path: /n62obVJjMAsZQoBeO7w
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 16"
+  network: xhttp
+  port: 443
+  server: x7.c0-8.ccwu.cc
+  servername: x7.c0-8.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  xhttp-opts:
+    host: x7.c0-8.ccwu.cc
+    mode: auto
+    path: /YeG2uPgJMiscgv4o
+- cipher: aes-256-gcm
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 17"
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.18
+  type: ss
+  udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 18"
+  network: xhttp
+  port: 443
+  server: f8.w-2.de5.net
+  servername: f8.w-2.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+  xhttp-opts:
+    host: f8.w-2.de5.net
+    mode: auto
+    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 19"
+  network: xhttp
+  port: 443
+  server: r2.w-9.de5.net
+  servername: r2.w-9.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: a521e547-0a42-48cd-96df-1d366585e303
+  xhttp-opts:
+    host: r2.w-9.de5.net
+    mode: auto
+    path: /gAyglBvCxiaT3A1higrY1D
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 21"
+  network: xhttp
+  port: 443
+  server: d4.fu-2.ccwu.cc
+  servername: d4.fu-2.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+  xhttp-opts:
+    host: d4.fu-2.ccwu.cc
+    mode: auto
+    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "ProxyPool | \U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 22"
+  network: xhttp
+  port: 443
+  server: n8.w-9.de5.net
+  servername: n8.w-9.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: a521e547-0a42-48cd-96df-1d366585e303
+  xhttp-opts:
+    host: n8.w-9.de5.net
+    mode: auto
+    path: /gAyglBvCxiaT3A1higrY1D
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 23"
+  network: xhttp
+  port: 443
+  server: d3.fu-2.ccwu.cc
+  servername: d3.fu-2.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+  xhttp-opts:
+    host: d3.fu-2.ccwu.cc
+    mode: auto
+    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 24"
+  network: xhttp
+  port: 443
+  server: b2.c0-8.ccwu.cc
+  servername: b2.c0-8.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  xhttp-opts:
+    host: b2.c0-8.ccwu.cc
+    mode: auto
+    path: /YeG2uPgJMiscgv4o
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 26"
+  network: xhttp
+  port: 443
+  server: d5.fu-2.ccwu.cc
+  servername: d5.fu-2.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+  xhttp-opts:
+    host: d5.fu-2.ccwu.cc
+    mode: auto
+    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 27"
+  network: ws
+  port: 443
+  server: r6.w-5.de5.net
+  servername: r6.w-5.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
   ws-opts:
     headers:
-      Host: senflarelink-node-zp5xc3.pages.dev
-    path: /
+      Host: r6.w-5.de5.net
+    path: /gXUsF8viys9mv5mnZ75b
+    v2ray-http-upgrade: true
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 28"
+  network: xhttp
+  port: 443
+  server: s1.fu-2.ccwu.cc
+  servername: s1.fu-2.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+  xhttp-opts:
+    host: s1.fu-2.ccwu.cc
+    mode: auto
+    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 29"
+  network: xhttp
+  port: 443
+  server: t5.dd-02.ccwu.cc
+  servername: t5.dd-02.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  xhttp-opts:
+    host: t5.dd-02.ccwu.cc
+    mode: auto
+    path: /n62obVJjMAsZQoBeO7w
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 30"
+  network: xhttp
+  port: 443
+  server: h0.xxd-6.ccwu.cc
+  servername: h0.xxd-6.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  xhttp-opts:
+    host: h0.xxd-6.ccwu.cc
+    mode: auto
+    path: /n62obVJjMAsZQoBeO7w
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 31"
+  network: xhttp
+  port: 443
+  server: g7.c0-8.ccwu.cc
+  servername: g7.c0-8.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+  xhttp-opts:
+    host: g7.c0-8.ccwu.cc
+    mode: auto
+    path: /YeG2uPgJMiscgv4o
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 32"
+  network: xhttp
+  port: 443
+  server: r4.w-9.de5.net
+  servername: r4.w-9.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: a521e547-0a42-48cd-96df-1d366585e303
+  xhttp-opts:
+    host: r4.w-9.de5.net
+    mode: auto
+    path: /gAyglBvCxiaT3A1higrY1D
+- cipher: aes-256-gcm
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 33"
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.45
+  type: ss
+  udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 34"
+  network: xhttp
+  port: 443
+  server: y6.20260926-0x.ccwu.cc
+  servername: y6.20260926-0x.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+  xhttp-opts:
+    host: y6.20260926-0x.ccwu.cc
+    mode: auto
+    path: /YeG2uPgJMiscgv4o
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 35"
+  network: xhttp
+  port: 443
+  server: bbb.1111-08.ccwu.cc
+  servername: bbb.1111-08.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
+  xhttp-opts:
+    host: bbb.1111-08.ccwu.cc
+    mode: auto
+    path: /NgInAz8EvgxBHueA9ne8tqLzLX
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 36"
+  network: xhttp
+  port: 443
+  server: s6.fu-2.ccwu.cc
+  servername: s6.fu-2.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+  xhttp-opts:
+    host: s6.fu-2.ccwu.cc
+    mode: auto
+    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 38"
+  network: xhttp
+  port: 443
+  server: s1.taiwan-3.ccwu.cc
+  servername: s1.taiwan-3.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0f82ba4b-3a55-468d-bb89-ec2e25e21699
+  xhttp-opts:
+    host: s1.taiwan-3.ccwu.cc
+    mode: auto
+    path: /n62obVJjMAsZQoBeO7w
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 39"
+  network: xhttp
+  port: 443
+  server: h7.w-5.de5.net
+  servername: h7.w-5.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+  xhttp-opts:
+    host: h7.w-5.de5.net
+    mode: auto
+    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 40"
+  network: xhttp
+  port: 443
+  server: r3.w-9.de5.net
+  servername: r3.w-9.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: a521e547-0a42-48cd-96df-1d366585e303
+  xhttp-opts:
+    host: r3.w-9.de5.net
+    mode: auto
+    path: /gAyglBvCxiaT3A1higrY1D
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD | USA 41"
+  network: tcp
+  port: 37363
+  reality-opts:
+    public-key: 7ZoIIHoMoH_hhPIOQcHC9hwYc7S_m5caK-rpDXmhY2g
+    short-id: d0dc35bffc929a
+  server: yydsnwhgwlsgxjp.jiedddym.com
+  servername: fastcdn.hoyoverse.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b59b6535-5309-4646-b2ee-b57ed5519c56
